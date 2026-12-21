@@ -1,0 +1,15 @@
+# Vicino AI
+
+> Studio web à Enghien (Belgique) : sites vitrines, boutiques en ligne et automatisations pour les commerçants et PME de Belgique. Un seul interlocuteur. Français et anglais.
+
+## Ce que fait Vicino AI
+- Sites vitrines sur mesure, rapides et bilingues, avec réservation ou demande de rendez-vous en ligne.
+- Boutiques en ligne (Shopify), SEO et visibilité dans les réponses des IA, campagnes publicitaires.
+- Automatisations : relances, tri des demandes, rapports.
+
+## Pages
+- [Accueil (français)](https://vicinoai.com/)
+- [Home (English)](https://vicinoai.com/en/)
+
+## Contact
+- contact@vicinoai.com
