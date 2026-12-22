@@ -1,0 +1,1794 @@
+<!DOCTYPE html><html lang="nl" data-static=""><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vicino AI · Websites &amp; webshops in Edingen, België</title>
+
+<meta name="description" content="Webstudio in Edingen (Enghien): websites, webshops en e-mailnieuwsbrieven voor Belgische handelaars en kmo's. Eén aanspreekpunt, geen jargon.">
+<meta name="theme-color" content="#0c0b0a">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<script>document.documentElement.classList.add("js")</script>
+
+<style>
+@font-face{font-family:"Bricolage";src:url(/fonts/bricolage.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Serif";src:url(/fonts/serif-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Serif";src:url(/fonts/serif.woff2) format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Mono";src:url(/fonts/mono.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Mono";src:url(/fonts/mono500.woff2) format("woff2");font-weight:500;font-display:swap}
+
+/* Les couleurs de thème sont animables : le fond change en douceur d'une section à l'autre */
+@property --bg{syntax:"<color>";inherits:true;initial-value:#0c0b0a}
+@property --ink{syntax:"<color>";inherits:true;initial-value:#efe8dc}
+@property --mute{syntax:"<color>";inherits:true;initial-value:#8d857a}
+@property --line{syntax:"<color>";inherits:true;initial-value:#3a3631}
+@property --lg{syntax:"<color>";inherits:true;initial-value:#262320}
+@property --lo{syntax:"<color>";inherits:true;initial-value:#d4693f}
+
+:root{
+  --terra:#d4693f; --paper:#ece4d6; --night:#0c0b0a;
+  --ease:cubic-bezier(.22,.8,.2,1);
+  --sans:"Bricolage",ui-sans-serif,system-ui,"Segoe UI",Helvetica,Arial,sans-serif;
+  --serif:"Serif",Georgia,"Times New Roman",serif;
+  --mono:"Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+body{--cta:#120b07;--bg:#0c0b0a;--ink:#efe8dc;--mute:#8d857a;--line:#3a3631;--lg:#262320;--lo:#d4693f}
+body[data-t=paper]{--cta:#fff7ee;--bg:#ece4d6;--ink:#14110f;--mute:#6b6358;--line:#b9ae9b;--lg:#cfc5b3;--lo:#a84a25}
+body[data-t=terra]{--cta:#120b07;--bg:#2a1710;--ink:#efe8dc;--mute:#b8a595;--line:#5a3a2b;--lg:#3d2418;--lo:#d4693f}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{
+  background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:1.0625rem;line-height:1.5;
+  -webkit-font-smoothing:antialiased;overflow-x:clip;
+  transition:--bg .9s var(--ease),--ink .9s var(--ease),--mute .9s var(--ease),--line .9s var(--ease),--lg .9s var(--ease),--lo .9s var(--ease);
+}
+/* grain léger : donne une matière de papier imprimé, très discret */
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.07;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+img,svg,video{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+::selection{background:var(--terra);color:#120b07}
+.wrap{width:min(1320px,92vw);margin-inline:auto}
+p{text-wrap:pretty}
+em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--lo);letter-spacing:-.01em}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.big{font-weight:780;letter-spacing:-.045em;line-height:.93;text-wrap:balance}
+.big em{font-size:1.06em;letter-spacing:-.03em}
+
+/* révélation des titres : mots qui montent depuis un masque */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .1em .12em 0;margin:0 -.1em -.12em 0}
+.js .wi{display:inline-block;transform:translateY(112%);transition:transform 1s var(--ease);transition-delay:calc(var(--d,0)*38ms)}
+.wi{display:inline-block}
+.in .wi,.in.wi{transform:none}
+.js [data-split]:not(.obs){visibility:hidden}
+.js .fade{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*90ms)}
+.js .fade.in{opacity:1;transform:none}
+/* les éléments du haut de page apparaissent par une animation CSS : aucun JavaScript à attendre */
+.js .hero .fade{opacity:1;transform:none;transition:none;animation:rise .9s var(--ease) both;animation-delay:calc(var(--i,0)*90ms + .1s)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+
+/* LOGO */
+.vmark{display:block;overflow:visible}
+.vmark .vg{fill:none;stroke:var(--lg);stroke-width:var(--vd,22);stroke-linecap:round;stroke-linejoin:round}
+.vmark .vo{fill:none;stroke:var(--lo);stroke-width:var(--vo,6);stroke-linecap:round;stroke-linejoin:round}
+.logo{display:flex;align-items:center;gap:.7rem}
+.logo .vmark{height:30px;width:auto;--vd:30;--vo:13}
+.logo .vmark .vg{stroke:color-mix(in srgb,var(--ink) 28%,transparent)}
+.logo .wm{font-weight:700;font-size:.95rem;letter-spacing:.28em;text-transform:uppercase}
+.logo .wm b{color:var(--lo);font-weight:700;margin-left:.2em}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:60;padding:14px 0;transition:background-color .5s,border-color .5s;border-bottom:1px solid transparent}
+nav.solid{background:var(--bg);border-bottom-color:var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.links{display:flex;gap:2rem}
+.links a{position:relative;padding:.2rem 0}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.links a:hover::after{transform:scaleX(1)}
+.nav-r{display:flex;align-items:center;gap:1.2rem}
+.lang{display:flex;gap:.2rem;align-items:center}
+.lang button{background:none;border:0;cursor:pointer;opacity:.72;padding:.2rem .15rem;transition:opacity .3s}
+.lang a{opacity:.72;padding:.2rem .15rem}.lang a[aria-current=true]{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.lang span{opacity:.5}
+
+.btn{position:relative;display:inline-flex;align-items:center;gap:.7rem;padding:1rem 1.5rem;border:1.5px solid currentColor;border-radius:0;font-family:var(--mono);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;background:transparent;overflow:hidden;isolation:isolate;transition:color .4s var(--ease),transform .35s var(--ease)}
+.btn::before{content:"";position:absolute;inset:-1px;background:var(--ink);transform:translateY(101%);transition:transform .45s var(--ease);z-index:-1}
+.btn:hover{color:var(--bg)}
+.btn:hover::before{transform:none}
+.btn svg{width:15px;height:15px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn:active{transform:scale(.97)!important}
+.btn.pri{background:var(--lo);color:var(--cta);border-color:var(--lo);font-weight:600;padding:1.15rem 1.9rem;font-size:.86rem;box-shadow:0 10px 30px -12px color-mix(in srgb,var(--lo) 80%,transparent)}
+.btn.pri::before{background:var(--ink)}
+.btn.pri:hover{color:var(--bg);border-color:var(--ink)}
+.btn.pri svg{width:18px;height:18px;flex:none}
+.btn.pri.pulse{animation:ctaPulse 2.8s var(--ease) infinite}
+.btn.pri.pulse:hover{animation:none}
+@keyframes ctaPulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--lo) 55%,transparent)}70%,100%{box-shadow:0 0 0 16px transparent}}
+@media (prefers-reduced-motion:reduce){.btn.pri.pulse{animation:none}}
+.btn.sm,.btn.pri.sm{padding:.7rem 1.15rem;font-size:.74rem}
+
+/* HERO */
+.hero{isolation:isolate;position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:140px 0 56px;overflow:hidden}
+.hero-mark{position:absolute;right:-2vw;top:50%;height:min(78vh,740px);width:auto;transform:translateY(-44%);pointer-events:none;--vd:21;--vo:5.5}
+.hero-mark .g1,.hero-mark .g2{transition:transform 1s var(--ease)}
+.hero-mark .vg{opacity:0;animation:fadeg 1.4s .1s var(--ease) forwards}
+.hero-mark .vo{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s .35s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadeg{to{opacity:1}}
+.hero .kicker{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;color:var(--mute);margin-bottom:clamp(1.2rem,3vw,2.4rem);position:relative}
+.hero h1{font-size:clamp(2.7rem,9.4vw,9rem);position:relative}
+.hero h1 .l2{display:block}
+.cyc-row{position:relative;display:flex;flex-wrap:wrap;gap:.2rem .7rem;align-items:baseline;margin-top:clamp(1.4rem,3vw,2.6rem);font-size:clamp(1.25rem,2.6vw,2.1rem);font-weight:500;letter-spacing:-.02em}
+.cyc-row .pre{color:var(--mute)}
+.cyc{display:inline-block;overflow:hidden;vertical-align:bottom;height:1.25em;line-height:1.25}
+.cyc span{display:block;white-space:nowrap}
+.hero-bot{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-top:clamp(2rem,5vw,4rem);position:relative}
+.lead{max-width:44ch;color:var(--mute);font-size:clamp(1rem,1.3vw,1.18rem)}
+.lead b{color:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.cta-note{margin-top:1rem;font-size:.74rem;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;gap:.6rem}
+.cta-note::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lo);flex:none}
+.cta-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem 2.4rem;margin-top:clamp(2.6rem,6vw,4.5rem);padding-top:clamp(1.6rem,3vw,2.4rem);border-top:1px solid var(--line)}
+.cta-band p{font-size:clamp(1.5rem,3.6vw,2.8rem);font-weight:760;letter-spacing:-.035em;line-height:1.05;max-width:20ch}
+.cta-band p em{font-family:var(--serif,'Instrument Serif',serif);font-weight:400;color:var(--lo)}
+.fab{white-space:nowrap;position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));z-index:60;transform:translate(-50%,160%);transition:transform .5s var(--ease),opacity .3s;opacity:0;pointer-events:none;display:none}
+@media (max-width:960px){.fab{display:inline-flex;--lo:#d4693f;--cta:#120b07;--ink:#efe8dc;--bg:#0c0b0a;box-shadow:0 14px 40px -10px rgba(0,0,0,.6)}.fab.show{transform:translate(-50%,0);opacity:1;pointer-events:auto}}
+.avail{display:flex;align-items:center;gap:.6rem}
+.dot{width:8px;height:8px;background:var(--terra);border-radius:50%;animation:ping 2.4s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(212,105,63,.7)}70%,100%{box-shadow:0 0 0 10px rgba(212,105,63,0)}}
+.badge{position:absolute;right:max(4vw,calc(50% - 640px));bottom:clamp(120px,18vh,200px);z-index:2;--s:clamp(108px,11vw,150px);width:var(--s);height:var(--s);border-radius:50%;background:var(--terra);color:#120b07;display:grid;place-items:center;transform:rotate(-8deg);z-index:2}
+.badge svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.badge text{font-family:var(--mono);font-size:9.6px;text-transform:uppercase;fill:#120b07}
+.badge .vmark{height:34%;width:auto;--vd:30;--vo:13}
+.badge .vmark .vg{stroke:rgba(18,11,7,.22)}.badge .vmark .vo{stroke:#120b07}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* le champ de points remplace le grand V du hero (le V reste dans le menu, le badge et les bandeaux) */
+.hero-mark{display:none}
+.hero.no-wave .hero-mark{display:block}
+.hero .lead,.hero .cyc-row,.hero .kicker{text-shadow:0 0 18px var(--bg),0 0 6px var(--bg)}
+#wave{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block;pointer-events:none;opacity:0;transition:opacity 1.4s var(--ease)}
+#wave.on{opacity:1}
+
+/* BANDEAUX qui se croisent */
+.bands{position:relative;z-index:3;padding:clamp(3rem,8vw,7rem) max(4vw,calc(50% - 640px)) clamp(3rem,8vw,7rem);overflow-x:clip}
+.stk{display:block;list-style:none;margin:0;padding:0}
+.stk li{position:relative;display:flex;align-items:center;gap:clamp(.8rem,2vw,1.6rem);padding:.05em 0;border-top:1px solid rgba(236,228,214,.14);font-size:clamp(2rem,6.4vw,5.8rem);line-height:.98;font-weight:780;letter-spacing:-.045em;text-transform:uppercase}
+.stk li:last-child{border-bottom:1px solid rgba(236,228,214,.14)}
+.stk .no{font:500 .72rem/1 'DM Mono',ui-monospace,monospace;letter-spacing:.08em;color:rgba(236,228,214,.5);flex:none;width:2.2rem;align-self:flex-start;padding-top:1.1em}
+.stk .w{display:inline-block;padding:.08em .04em .1em 0;color:transparent;background:linear-gradient(var(--terra),var(--terra)) no-repeat 0 0/calc(var(--p,0)*100%) 100%,linear-gradient(rgba(236,228,214,.2),rgba(236,228,214,.2));-webkit-background-clip:text;background-clip:text}
+.stk em.w{text-transform:none;font-size:1.1em}
+.stk .vm{height:.5em;width:auto;--vd:30;--vo:13;margin-left:auto;align-self:center;opacity:calc(.25 + var(--p,0)*.75);flex:none}
+@media (hover:hover){.stk li{transition:padding-left .35s cubic-bezier(.2,.7,.2,1)}.stk li:hover{padding-left:clamp(.6rem,2vw,1.6rem)}}
+@media (prefers-reduced-motion:reduce){.stk .w{--p:1!important;transform:none}}
+
+/* SECTIONS */
+section{position:relative;padding:clamp(80px,11vw,170px) 0}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2.2rem,5vw,4.5rem)}
+.sec-h h2{font-size:clamp(2.4rem,6.6vw,6rem);max-width:15ch}
+.sec-h .mono{color:var(--mute);padding-bottom:.6rem}
+
+/* OFFRES : tableau éditorial */
+.rows{border-top:1.5px solid var(--ink)}
+.orow{display:grid;grid-template-columns:5rem 1.15fr 1fr;gap:clamp(1rem,3vw,3rem);padding:clamp(1.8rem,3.6vw,3.2rem) 0;border-bottom:1.5px solid var(--ink);position:relative;transition:padding .5s var(--ease)}
+.orow::before{content:"";position:absolute;inset:0 -4vw;background:var(--ink);transform:scaleY(0);transform-origin:bottom;transition:transform .55s var(--ease);z-index:-1}
+.orow{isolation:isolate}
+.orow:hover{color:var(--bg);padding-left:1.2rem}
+.orow:hover::before{transform:none}
+.orow:hover em{color:var(--terra)}
+.orow:hover .mute{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.orow .no{font-family:var(--serif);font-style:italic;font-size:clamp(2rem,4vw,3.4rem);line-height:1;color:var(--lo);transition:color .4s}
+.orow:hover .no{color:var(--terra)}
+.orow h3{font-size:clamp(1.9rem,4.2vw,3.7rem);font-weight:760;letter-spacing:-.04em;line-height:.98;text-wrap:balance}
+.orow .tag{display:block;margin-bottom:1rem}
+.orow .tag.mute,.mute{color:var(--mute);transition:color .4s}
+.orow p.d{margin-bottom:1.2rem;max-width:40ch}
+.orow ul{list-style:none;display:grid;gap:.5rem}
+.orow li{display:flex;gap:.8rem;align-items:baseline;font-size:1rem}
+.orow li::before{content:"+";font-family:var(--mono);color:var(--lo);transition:color .4s}
+.orow:hover li::before{color:var(--terra)}
+#tarifs{padding-top:clamp(10px,2vw,30px)}
+.trow{grid-template-columns:1fr 1.25fr 15rem;align-items:start}
+@media(min-width:961px){html[lang=nl] .trow{grid-template-columns:1fr 1.1fr 19rem}html[lang=en] .trow{grid-template-columns:1fr 1.2fr 17rem}} /* le néerlandais est plus long : « vanaf € 1.290 » */
+.trow h3{font-size:clamp(1.7rem,3.4vw,3rem)}
+.trow .px{text-align:right;display:grid;gap:.5rem;justify-items:end;align-content:start}
+.trow .px b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(2.3rem,4.6vw,4.2rem);line-height:1;white-space:nowrap;letter-spacing:-.02em}
+.trow:hover .px b{color:var(--terra)}
+.tnote{max-width:68ch;margin-top:clamp(1.2rem,2.4vw,2rem);font-size:.95rem}
+/* TARIFS : effet d'entrée */
+#tarifs{overflow:clip;isolation:isolate}
+#tarifs .wrap{position:relative;z-index:1}
+.tbg{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.4s var(--ease)}
+#tarifs.live .tbg{opacity:1}
+.teuro{position:absolute;right:-4vw;top:8%;z-index:0;pointer-events:none;font-family:var(--serif);font-style:italic;font-size:clamp(22rem,58vw,62rem);line-height:.8;color:transparent;-webkit-text-stroke:2px color-mix(in srgb,var(--lo) 62%,transparent);opacity:0;transform:translate3d(0,calc((var(--sp,0) - .5)*-18%),0) rotate(calc(-8deg + var(--sp,0)*10deg)) scale(.85);transition:opacity 1.6s var(--ease);will-change:transform}
+#tarifs.live .teuro{opacity:.85}
+.js .trow.fade{transform:translateY(46px) scale(.985);transition-duration:1s;transition-delay:calc(var(--i,0)*120ms)}
+.js .trow.fade.in{transform:none}
+.js .trow .px b{display:inline-block;opacity:0;transform:translateX(30px) scale(.75);transform-origin:right center;transition:opacity .7s var(--ease),transform .9s cubic-bezier(.34,1.56,.64,1);transition-delay:calc(var(--i,0)*120ms + .25s)}
+.js .trow.in .px b{opacity:1;transform:none}
+.trow.hot .tag::before{content:"";display:inline-block;width:.6rem;height:.6rem;margin-right:.7rem;border-radius:50%;background:var(--lo);box-shadow:0 0 0 0 color-mix(in srgb,var(--lo) 60%,transparent);animation:hotp 2s infinite}
+@keyframes hotp{70%{box-shadow:0 0 0 .8rem transparent}100%{box-shadow:0 0 0 0 transparent}}
+.trow::after{content:"";position:absolute;left:0;top:-1.5px;height:1.5px;width:100%;background:var(--lo);transform:scaleX(0);transform-origin:left;transition:transform 1.1s var(--ease);transition-delay:calc(var(--i,0)*120ms + .1s)}
+.trow.in::after{transform:scaleX(1);opacity:0;transition:transform 1.1s var(--ease),opacity .6s 1.1s}
+@media(prefers-reduced-motion:reduce){.tbg,.teuro{display:none}.trow.hot .tag::before{animation:none}.js .trow .px b{opacity:1;transform:none;transition:none}.trow::after{display:none}}
+.upsell{display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:clamp(1.6rem,3vw,2.6rem)}
+.upsell p{max-width:62ch;font-size:clamp(1.15rem,1.9vw,1.55rem);letter-spacing:-.015em;line-height:1.3}
+.upsell p b{font-weight:600}
+
+/* RÉALISATIONS */
+.proj{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(1rem,2vw,2rem);align-items:center;margin-bottom:clamp(4rem,9vw,9rem)}
+.proj:last-child{margin-bottom:0}
+.proj .shot{grid-column:1/9;position:relative;transform:rotate(-1.2deg);transition:transform .8s var(--ease);background:#161311;display:block}
+.proj.rev .shot{grid-column:5/13;transform:rotate(1.2deg);order:2}
+.proj.rev .info{order:1;grid-column:1/5}
+.proj:hover .shot{transform:rotate(0)}
+.shot .frame{aspect-ratio:16/10;overflow:hidden;position:relative;outline:1.5px solid var(--ink);outline-offset:-1.5px}
+.shot video{width:100%;height:100%;object-fit:cover;object-position:top center}
+.shot .num{position:absolute;left:-1px;top:-1px;z-index:2;background:var(--ink);color:var(--bg);padding:.45rem .75rem}
+.proj .info{grid-column:9/13}
+.proj .info>.mono:first-child{color:var(--mute);display:block;margin-bottom:1rem}
+.proj h3{font-size:clamp(2.1rem,4.4vw,4.1rem);font-weight:780;letter-spacing:-.045em;line-height:.95;margin-bottom:1.1rem}
+.proj .k{max-width:36ch;margin-bottom:1.3rem;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.4rem}
+.chips span{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:.32rem .6rem}
+.chips span.live{background:var(--terra);color:#120b07;border-color:var(--terra)}
+.visit{display:inline-flex;gap:.6rem;align-items:center;border-bottom:1.5px solid currentColor;padding-bottom:.2rem}
+.visit svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.visit:hover svg{transform:translate(3px,-3px)}
+
+/* curseur à étiquette sur les vidéos */
+.cur{position:fixed;left:0;top:0;z-index:95;width:96px;height:96px;margin:-48px 0 0 -48px;border-radius:50%;background:var(--terra);color:#120b07;display:grid;place-items:center;text-align:center;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.2;pointer-events:none;transform:translate3d(-200px,-200px,0) scale(0);transition:scale .35s var(--ease);will-change:transform}
+.cur.on{scale:1}
+.cur{scale:0}
+@media(pointer:fine){[data-cur]{cursor:none}}
+
+
+/* GALERIE coverflow : une grande image au centre, des tranches de chaque côté */
+.cf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.cf-head h3{font-size:clamp(2rem,4.6vw,4.2rem)}
+.cf-head .mono{color:var(--mute)}
+.cf-tools{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;padding-bottom:.4rem}
+.cf{position:relative;overflow:hidden;outline:none;touch-action:pan-y;user-select:none;-webkit-user-select:none;height:460px}
+.cf:focus-visible{outline:1.5px solid var(--lo);outline-offset:4px}
+.cf-stage{position:absolute;inset:0;isolation:isolate;z-index:0}
+.cf-card{position:absolute;left:50%;top:50%;width:0;height:0;cursor:pointer;will-change:transform,opacity}
+.cf-in{position:absolute;left:0;top:0;transform:translate(-50%,-50%);overflow:hidden;background:#161311;box-shadow:0 24px 70px rgba(0,0,0,.5),inset 0 0 0 1px rgba(239,232,220,.08)}
+.cf-in img{width:100%;height:100%;object-fit:cover;object-position:24% top;display:block;pointer-events:none;-webkit-user-drag:none}
+.cf-dim{position:absolute;inset:0;background:#0c0b0a;opacity:0;pointer-events:none}
+.cf-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2000;width:54px;height:54px;border:0;border-radius:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer;transition:background-color .3s,color .3s,transform .3s var(--ease)}
+.cf-btn:hover{background:var(--terra);color:#120b07}
+.cf-btn:active{transform:translateY(-50%) scale(.94)}
+.cf-btn.prev{left:2%}.cf-btn.next{right:2%}
+.cf-btn svg{width:20px;height:20px}
+.cf-cap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:1.2rem;border-top:1.5px solid var(--ink);padding-top:1rem}
+.cf-cap b{font-weight:500}
+.cf-cap span{color:var(--mute)}
+@media(max-width:560px){.cf-btn{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){.cf-btn{transition:none}}
+
+/* MÉTHODE */
+.steps{border-top:1.5px solid var(--ink)}
+.step{display:grid;grid-template-columns:7rem 1fr 1.1fr;gap:clamp(1rem,3vw,3rem);align-items:baseline;padding:clamp(1.4rem,2.8vw,2.4rem) 0;position:relative}
+.step::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--ink);transform-origin:left;transition:transform 1.2s var(--ease)}
+.js .step::after{transform:scaleX(0)}
+.js .step.in::after{transform:none}
+.step .n{font-family:var(--serif);font-style:italic;font-size:clamp(3.2rem,7vw,6.4rem);line-height:.8;color:var(--lo)}
+.step h3{font-size:clamp(1.5rem,3vw,2.5rem);font-weight:740;letter-spacing:-.035em;line-height:1}
+.step p{color:var(--mute);max-width:44ch}
+
+/* À PROPOS */
+.about-t{font-size:clamp(1.9rem,4.6vw,4.2rem);font-weight:660;letter-spacing:-.04em;line-height:1.04;max-width:22ch}
+.about-t .sw{color:color-mix(in srgb,var(--ink) 50%,var(--bg));transition:color .35s}
+.about-t .sw.on{color:var(--ink)}
+.about-t em .sw.on{color:var(--lo)}
+.about-t em{font-size:1.05em}
+.facts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:clamp(2rem,4vw,3.4rem)}
+.facts span{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);padding:.5rem .8rem}
+.photo-slot{display:none}
+
+/* CONTACT */
+.contact h2{font-size:clamp(3.6rem,15vw,14rem);margin-bottom:clamp(1.4rem,3vw,2.6rem)}
+.contact .sub{font-size:clamp(1.1rem,1.8vw,1.5rem);max-width:34ch;margin-bottom:clamp(1.6rem,3vw,2.6rem);letter-spacing:-.01em}
+.mail{display:inline-block;font-size:clamp(1.6rem,5.4vw,4.8rem);font-weight:720;letter-spacing:-.04em;line-height:1;border-bottom:.08em solid currentColor;transition:letter-spacing .5s var(--ease)}
+.mail:hover{letter-spacing:-.02em}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:end}
+form{display:grid;gap:1.1rem}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+input,textarea,select{width:100%;background:transparent;border:0;border-bottom:1.5px solid var(--ink);color:var(--ink);padding:.8rem 0;font:inherit;font-size:1.05rem;border-radius:0;transition:border-color .3s,padding .3s}
+input::placeholder,textarea::placeholder{color:var(--mute);opacity:1}
+input:focus,textarea:focus,select:focus{padding-left:.5rem}
+select option{background:var(--paper);color:#14110f}
+select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 14px) 55%,calc(100% - 8px) 55%;background-size:6px 6px;background-repeat:no-repeat}
+textarea{min-height:96px;resize:vertical}
+.note{font-family:var(--mono);font-size:.74rem;letter-spacing:.05em;color:var(--mute)}
+footer{padding:clamp(1rem,2vw,2rem) 0 40px;position:relative}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1.4rem;flex-wrap:wrap;border-top:1.5px solid var(--ink);padding-top:1.6rem}
+.foot .brand{display:flex;align-items:center;gap:.8rem}
+.foot .brand .vmark{height:28px;width:auto;--vd:30;--vo:13}
+.foot .brand .vmark .vg{stroke:color-mix(in srgb,var(--ink) 28%,transparent)}
+.foot .tag2{display:block;color:var(--mute);margin-top:.3rem}
+.foot a{border-bottom:1px solid transparent;transition:border-color .3s}.foot a:hover{border-color:currentColor}
+.foot-r{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;align-items:center}
+
+
+/* ACCESSIBILITÉ : lien d'évitement, focus visible, texte pour lecteurs d'écran */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-80px;z-index:200;background:var(--terra);color:#120b07;padding:.8rem 1.1rem;font-family:var(--mono);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;transition:top .25s var(--ease)}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--lo);outline-offset:3px}
+.btn.pri:focus-visible{outline-color:var(--ink)}
+main:focus{outline:none}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+
+/* MENU MOBILE */
+.burger{display:none;width:44px;height:44px;margin-right:-10px;background:none;border:0;cursor:pointer;position:relative;color:inherit}
+.burger i{position:absolute;left:11px;right:11px;height:1.5px;background:currentColor;transition:transform .4s var(--ease),top .4s var(--ease)}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:26px}
+body.mo .burger i:nth-child(1){top:21.5px;transform:rotate(45deg)}
+body.mo .burger i:nth-child(2){top:21.5px;transform:rotate(-45deg)}
+.menu{position:fixed;inset:0;z-index:55;background:#0c0b0a;color:#efe8dc;display:flex;flex-direction:column;justify-content:center;padding:96px 6vw 40px;visibility:hidden;opacity:0;transition:opacity .35s,visibility 0s .35s}
+body.mo .menu{visibility:visible;opacity:1;transition:opacity .35s}
+body.mo{overflow:hidden}
+body.mo nav{--ink:#efe8dc;--bg:#0c0b0a;--lo:#d4693f;--line:#3a3631;color:#efe8dc;background:#0c0b0a;border-bottom-color:transparent}
+.menu .ml{display:block;font-size:clamp(2.4rem,11vw,4rem);font-weight:760;letter-spacing:-.04em;line-height:1.12;padding:.3rem 0}
+.menu .m-cta{margin-top:2.2rem;align-self:flex-start}
+.menu .m-sub{margin-top:2rem;color:#a39b8f}
+
+/* FAQ */
+.faq{margin-top:clamp(4rem,8vw,7rem)}
+.faq h3{font-size:clamp(2rem,4.6vw,4rem);margin-bottom:clamp(1.4rem,3vw,2.4rem);max-width:16ch}
+.faq details{border-top:1.5px solid var(--ink)}
+.faq details:last-child{border-bottom:1.5px solid var(--ink)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:1.3rem 0;font-size:clamp(1.15rem,2vw,1.6rem);font-weight:600;letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:22px;height:22px;position:relative}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:0;right:0;top:50%;height:1.5px;background:currentColor;transition:transform .35s var(--ease)}
+.faq summary i::after{transform:rotate(90deg)}
+.faq details[open] summary i::after{transform:none}
+.faq details p{color:var(--mute);max-width:62ch;padding:0 0 1.5rem}
+
+/* FORMULAIRE : libellés visibles */
+.fld{display:grid;gap:0;min-width:0}
+.fld>span{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.f-act{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.f-legal{max-width:52ch;line-height:1.5}
+.f-legal a{text-decoration:underline;text-underline-offset:3px}
+.fstat{font-size:.98rem;min-height:0}
+.fstat:not(:empty){padding:.9rem 1rem;border:1.5px solid var(--ink)}
+.fstat .copy{margin-left:.6rem;background:var(--ink);color:var(--bg);border:0;padding:.45rem .7rem;cursor:pointer}
+.c-info{margin-top:1.4rem;color:var(--mute)}
+.c-info a{text-decoration:underline;text-underline-offset:3px}
+
+/* RÉSERVATION D'APPEL (créneaux) */
+.c-grid>*{min-width:0}
+.book{margin-top:clamp(1.8rem,3.4vw,3rem);min-width:0;max-width:100%}
+.book-t{font-size:clamp(1.8rem,3.4vw,3rem);font-weight:760;letter-spacing:-.04em;line-height:1}
+.book-s{margin:.7rem 0 1.2rem;max-width:44ch;line-height:1.5}
+.b-days{display:flex;gap:.5rem;overflow-x:auto;padding-bottom:.4rem;scrollbar-width:thin}
+.b-days button{flex:none;width:4.4rem;padding:.6rem 0;background:var(--lg);border:1.5px solid var(--line);color:var(--ink);display:grid;justify-items:center;line-height:1.15;cursor:pointer;font:inherit;transition:border-color .25s,background .25s}
+.b-days small{font-family:var(--mono);font-size:.68rem;letter-spacing:.04em;color:var(--mute);text-transform:capitalize}
+.b-days b{font-size:1.5rem;font-weight:720}
+.b-days button:hover{border-color:var(--lo)}
+.b-days button[aria-pressed=true]{background:var(--lo);border-color:var(--lo);color:var(--cta)}
+.b-days button[aria-pressed=true] small{color:var(--cta)}
+.b-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(5.2rem,1fr));gap:.5rem;margin-top:1rem}
+.b-slots button{height:2.7rem;border:1.5px solid var(--line);background:none;color:var(--ink);font:500 .95rem var(--mono);cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.b-slots button:hover{border-color:var(--lo)}
+.b-slots button[aria-pressed=true]{background:var(--ink);color:var(--cta);border-color:var(--ink)}
+.book .note{margin-top:.9rem}
+.recap{display:flex;gap:.8rem;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:.9rem 1rem;border:1.5px solid var(--lo)}
+.recap[hidden]{display:none}
+.recap .copy{background:var(--ink);color:var(--bg);border:0;padding:.45rem .7rem;cursor:pointer}
+.hp{position:absolute!important;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.b-days button:focus-visible,.b-slots button:focus-visible{outline:2px solid var(--lo);outline-offset:2px}
+
+/* MENTIONS LÉGALES / CONFIDENTIALITÉ */
+dialog.dlg{--bg:#ece4d6;--ink:#14110f;--mute:#5d564b;--lo:#a84a25;--line:#b9ae9b;background:#ece4d6;color:#14110f;border:0;padding:0;width:min(760px,94vw);max-height:88vh;margin:auto;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.5)}
+dialog.dlg::backdrop{background:rgba(12,11,10,.72)}
+.dlg-in{max-height:88vh;overflow:auto;padding:clamp(1.4rem,4vw,2.6rem);position:relative}
+.dlg-x{position:sticky;top:0;float:right;background:#14110f;color:#ece4d6;border:0;padding:.6rem .9rem;cursor:pointer;margin:0 0 1rem 1rem}
+.dlg h2{font-size:clamp(1.8rem,4vw,2.8rem);font-weight:760;letter-spacing:-.04em;line-height:1;margin-bottom:1.4rem}
+.dlg h3{font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:1.6rem 0 .5rem;font-weight:500}
+.dlg p{margin-bottom:.6rem;max-width:62ch}
+.dlg a{text-decoration:underline;text-underline-offset:3px}
+.idl{list-style:none;display:grid;gap:.3rem}
+.idl li span{display:inline-block;min-width:11.5rem;color:var(--mute)}
+.idl .todo{background:#d4693f;color:#120b07;padding:.05rem .45rem;font-weight:500}
+
+/* GALERIE : bouton pause */
+.cf-pp{display:inline-flex;align-items:center;gap:.6rem;background:none;border:1.5px solid currentColor;padding:.5rem .8rem;cursor:pointer;color:var(--ink)}
+.cf-pp svg{width:12px;height:12px}
+.cf-pp .i-play{display:none}
+.cf-pp[data-state=paused] .i-play{display:block}.cf-pp[data-state=paused] .i-pause{display:none}
+.cf-pp:hover{background:var(--ink);color:var(--bg)}
+@media(pointer:coarse){.lang button,.lang a{padding:.75rem .55rem}}
+
+@media(max-width:600px){.cyc-row{font-size:clamp(.92rem,4.1vw,1.25rem)}} /* la plus longue phrase du hero doit tenir sur une ligne */
+@media(max-width:960px){
+  .links{display:none}
+  .burger{display:block}
+  .orow{grid-template-columns:3rem 1fr}
+  .orow .col2{grid-column:2}
+  .trow{grid-template-columns:1fr}
+  .trow .col2{grid-column:auto}
+  .trow .px{text-align:left;justify-items:start}
+  .proj{display:block}
+  .proj .shot,.proj.rev .shot{display:block;margin-bottom:1.6rem}
+  .step{grid-template-columns:3.6rem 1fr}
+  .step p{grid-column:2}
+  .c-grid{grid-template-columns:1fr}
+  .hero-mark{opacity:.55;right:-14vw;height:62vh}
+  .badge{bottom:auto;top:96px;right:5vw}
+}
+@media(max-width:560px){
+  form .row{grid-template-columns:1fr}
+  .nav-r .btn{display:none}
+  .hero{padding-top:120px}
+  .hero h1{font-size:13.4vw}
+  .cyc-row{flex-direction:column;gap:0}
+}
+@media(min-width:961px){.menu{display:none}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .wi{transform:none;transition:none}.js .fade,.js .hero .fade{opacity:1;transform:none;transition:none;animation:none}
+  .hero-mark .vg{opacity:1;animation:none}.hero-mark .vo{stroke-dashoffset:0;animation:none}
+  .badge svg.ring,.dot{animation:none}
+  .about-t .sw{color:inherit}
+  *{transition-duration:.01ms!important}
+}
+</style>
+
+<link rel="canonical" href="https://vicinoai.com/nl/">
+<link rel="alternate" hreflang="fr" href="https://vicinoai.com/"><link rel="alternate" hreflang="en" href="https://vicinoai.com/en/"><link rel="alternate" hreflang="nl" href="https://vicinoai.com/nl/"><link rel="alternate" hreflang="x-default" href="https://vicinoai.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Vicino AI"><meta property="og:locale" content="nl_BE"><meta property="og:locale:alternate" content="fr_BE"><meta property="og:locale:alternate" content="en_GB">
+<meta property="og:title" content="Vicino AI · Websites &amp; webshops in Edingen, België"><meta property="og:description" content="Webstudio in Edingen (Enghien): websites, webshops en e-mailnieuwsbrieven voor Belgische handelaars en kmo's. Eén aanspreekpunt, geen jargon."><meta property="og:url" content="https://vicinoai.com/nl/"><meta property="og:image" content="https://vicinoai.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Vicino AI: dichter bij uw klanten">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Vicino AI · Websites &amp; webshops in Edingen, België"><meta name="twitter:description" content="Webstudio in Edingen (Enghien): websites, webshops en e-mailnieuwsbrieven voor Belgische handelaars en kmo's. Eén aanspreekpunt, geen jargon."><meta name="twitter:image" content="https://vicinoai.com/og.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin=""><link rel="preload" href="/fonts/serif-italic.woff2" as="font" type="font/woff2" crossorigin="">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://vicinoai.com/#org","name":"Vicino AI","url":"https://vicinoai.com/nl/","description":"Webstudio in Edingen (Enghien): websites, webshops en e-mailnieuwsbrieven voor Belgische handelaars en kmo's. Eén aanspreekpunt, geen jargon.","image":"https://vicinoai.com/og.jpg","logo":"https://vicinoai.com/logo-512.png","email":"contact@vicinoai.com","address":{"@type":"PostalAddress","addressLocality":"Enghien","addressCountry":"BE","streetAddress":"Rue de Strihoux 25, 7850 Enghien, Belgique"},"areaServed":{"@type":"Country","name":"Belgium"},"knowsLanguage":["fr","en","nl"],"serviceType":["Websiteontwerp","Webshop","E-mailnieuwsbrief"],"sameAs":["https://www.instagram.com/vicinoagency/"],"inLanguage":"nl","telephone":"+32 472 37 83 15"}</script></head>
+<body data-t="dark">
+<a class="skip" href="#main" data-i="sk">Naar de inhoud</a>
+
+<nav id="nav" data-al="nav_label" aria-label="Hoofdnavigatie">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo"><svg class="vmark" viewBox="170 140 280 360" aria-hidden="true"><path class="vg" d="M195 163 L300 466 L405 163"></path><path class="vo" d="M221 183 L321 476 L422 183"></path></svg><span class="wm">Vicino<span class="sr"> </span><b>AI</b></span></a>
+    <div class="links mono">
+      <a href="#offres" data-i="n_offers">Aanbod</a>
+      <a href="#tarifs" data-i="n_pricing">Tarieven</a>
+      <a href="#realisations" data-i="n_work">Projecten</a>
+      <a href="#methode" data-i="n_process">Werkwijze</a>
+      <a href="#apropos" data-i="n_about">Over mij</a>
+    </div>
+    <div class="nav-r">
+      <div class="lang mono" role="group" data-al="n_lang" aria-label="Taal"><a href="/" hreflang="fr" lang="fr">FR</a><span aria-hidden="true">/</span><a href="/en/" hreflang="en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/nl/" hreflang="nl" lang="nl" aria-current="true">NL</a></div>
+      <a href="#contact" class="btn pri sm mag"><span data-i="n_cta">Maak een afspraak</span></a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" data-al="menu_open" aria-label="Menu openen"><i></i><i></i></button>
+    </div>
+  </div>
+</nav>
+
+<a class="btn pri fab" id="fab" href="#contact"><span data-i="h_cta1">Maak een afspraak</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
+
+<div class="menu" id="menu">
+  <a class="ml" href="#offres" data-i="n_offers">Aanbod</a>
+  <a class="ml" href="#tarifs" data-i="n_pricing">Tarieven</a>
+  <a class="ml" href="#realisations" data-i="n_work">Projecten</a>
+  <a class="ml" href="#methode" data-i="n_process">Werkwijze</a>
+  <a class="ml" href="#apropos" data-i="n_about">Over mij</a>
+  <a class="btn pri m-cta" href="#contact"><span data-i="h_cta1">Maak een afspraak</span></a>
+  <span class="mono m-sub" data-i="h_k1">Webstudio · Edingen, België</span>
+</div>
+
+<main id="main" tabindex="-1">
+
+<div class="hero" id="top" data-theme="dark">
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <svg class="vmark hero-mark" id="heroMark" viewBox="170 140 280 360" aria-hidden="true"><g class="g1"><path class="vg" d="M195 163 L300 466 L405 163"></path></g><g class="g2"><path class="vo" pathLength="1" d="M221 183 L321 476 L422 183"></path></g></svg>
+
+  <div class="badge" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-39,0 a39,39 0 1,1 78,0 a39,39 0 1,1 -78,0"></path></defs><text><textPath href="#circ" id="badgeTxt" textLength="243" lengthAdjust="spacing">GEMAAKT IN EDINGEN · BELGIË · </textPath></text></svg>
+    <svg class="vmark" viewBox="170 140 280 360"><path class="vg" d="M195 163 L300 466 L405 163"></path><path class="vo" d="M221 183 L321 476 L422 183"></path></svg>
+  </div>
+
+  <div class="wrap">
+    <div class="kicker mono">
+      <span data-i="h_k1">Webstudio · Edingen, België</span><span data-i="h_k2">Vicino = “dichtbij” in het Italiaans</span>
+    </div>
+    <h1 class="big" data-split="" data-i="h_title"><em>Dichter</em><span class="l2">bij uw klanten.</span></h1>
+    <div class="cyc-row fade">
+      <span class="pre" data-i="h_pre">Ik maak</span>
+      <span class="cyc"><span id="cyc">de website van uw salon.</span></span>
+    </div>
+    <div class="hero-bot">
+      <div class="fade" style="--i:1">
+        <p class="lead" data-i="h_lead">Websites, webshops en nieuwsbrieven voor Belgische handelaars en kmo's. <b>Eén aanspreekpunt</b>, geen jargon, geen copy-pastesjabloon.</p>
+        <div class="cta">
+          <a href="#contact" class="btn pri pulse mag"><span data-i="h_cta1">Maak een afspraak</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
+          <a href="#realisations" class="btn mag"><span data-i="h_cta2">Bekijk de projecten</span></a>
+        </div>
+        <p class="cta-note mono" data-i="h_reass">Gratis gesprek van 20 minuten · vrijblijvend</p>
+      </div>
+      <div class="avail mono fade" style="--i:2"><span class="dot"></span><span data-i="h_m1">Beschikbaar voor nieuwe projecten</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="bands" aria-hidden="true"><ul class="stk"></ul></div>
+
+<section id="offres" data-theme="paper">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="big" data-split="" data-i="o_title">Twee <em>manieren</em> om dichter bij uw klant te komen.</h2>
+      <span class="mono" data-i="o_eyebrow">Wat ik doe</span>
+    </div>
+    <div class="rows">
+      <article class="orow fade">
+        <span class="no">01</span>
+        <div>
+          <span class="tag mono mute" data-i="o1_tag">Lokale handelaars</span>
+          <h3 data-i="o1_t">Een website die zin geeft om <em>binnen te stappen.</em></h3>
+        </div>
+        <div class="col2">
+          <p class="d mute" data-i="o1_p">Kapsalons, restaurants, bars, zelfstandigen: een verzorgde etalage, ontworpen voor mobiel en voor Google.</p>
+          <ul><li data-i="o1_l1">Website op maat, snel en tweetalig</li><li data-i="o1_l2">Online reservatie of afspraakaanvraag</li><li data-i="o1_l3">Google-bedrijfsprofiel en lokale zichtbaarheid geoptimaliseerd</li><li data-i="o1_l4">Beelden en inhoud klaar voor Instagram</li></ul>
+        </div>
+      </article>
+      <article class="orow fade">
+        <span class="no">02</span>
+        <div>
+          <span class="tag mono mute" data-i="o2_tag">Webshop &amp; nieuwsbrief</span>
+          <h3 data-i="o2_t">Online verkopen, zonder <em>uw avonden op te offeren.</em></h3>
+        </div>
+        <div class="col2">
+          <p class="d mute" data-i="o2_p">Voor kmo's die op het internet verkopen: een webshop die bezoekers omzet in klanten, en marketing die u kunt meten.</p>
+          <ul><li data-i="o2_l1">Shopify-webshop, kant-en-klaar</li><li data-i="o2_l2">SEO en GEO: beter zichtbaar op Google en in de antwoorden van AI-assistenten</li><li data-i="o2_l3">Advertenties en resultaatgerichte campagnes</li><li data-i="o2_l4">Mailchimp-nieuwsbrief: opvolging voor de feestdagen, verjaardagen en nieuwigheden</li></ul>
+        </div>
+      </article>
+    </div>
+    <div class="upsell fade">
+      <p data-i="o_up">Zodra de website online staat, kan ik ook <b>uw klanten opnieuw aanschrijven per e-mail</b>: een Mailchimp-nieuwsbrief voor de feestdagen, een verjaardag of een nieuwigheid.</p>
+      <a href="#contact" class="btn pri mag"><span data-i="o_upcta">Praten over nieuwsbrieven</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="tarifs" data-theme="paper">
+  <canvas class="tbg" aria-hidden="true"></canvas>
+  <span class="teuro" aria-hidden="true">€</span>
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="big" data-split="" data-i="t_title"><em>Duidelijke</em> prijzen, vóór het eerste gesprek.</h2>
+      <span class="mono" data-i="t_eyebrow">Tarieven</span>
+    </div>
+    <div class="rows">
+      <article class="orow trow hot fade">
+        <div>
+          <span class="tag mono mute" data-i="t1_tag">Eerste 3 klanten</span>
+          <h3 data-i="t1_t">Lancering</h3>
+        </div>
+        <div class="col2">
+          <p class="d mute" data-i="t1_p">Ik begin net, vandaar deze prijs. In ruil: een Google-recensie, een getuigenis en uw toestemming om het project te tonen.</p>
+          <ul><li data-i="t1_l1">Website van één pagina, geschikt voor mobiel</li><li data-i="t1_l2">Reservatielink (telefoon, formulier of uw eigen tool)</li><li data-i="t1_l3">Google-bedrijfsprofiel afgestemd op de website</li></ul>
+        </div>
+        <div class="px"><b data-i="t1_px">€&nbsp;590</b><span class="mono mute" data-i="t1_pn">eenmalig</span></div>
+      </article>
+      <article class="orow trow fade">
+        <div>
+          <span class="tag mono mute" data-i="t2_tag">Lokale zaak</span>
+          <h3 data-i="t2_t">Essentieel</h3>
+        </div>
+        <div class="col2">
+          <p class="d mute" data-i="t2_p">De volledige website van uw zaak, op één pagina.</p>
+          <ul><li data-i="t2_l1">Eén taal, geoptimaliseerde foto's</li><li data-i="t2_l2">Contactformulier</li><li data-i="t2_l3">Wettelijke vermeldingen inbegrepen</li></ul>
+        </div>
+        <div class="px"><b data-i="t2_px">€&nbsp;890</b><span class="mono mute" data-i="t2_pn">eenmalig</span></div>
+      </article>
+      <article class="orow trow fade">
+        <div>
+          <span class="tag mono mute" data-i="t3_tag">Om verder te gaan</span>
+          <h3 data-i="t3_t">Compleet</h3>
+        </div>
+        <div class="col2">
+          <p class="d mute" data-i="t3_p">Een website met meerdere pagina's om uw volledige aanbod voor te stellen.</p>
+          <ul><li data-i="t3_l1">Tot 5 pagina's, in het Frans en het Nederlands</li><li data-i="t3_l2">Menukaart of gedetailleerde prijzen, fotogalerij</li><li data-i="t3_l3">Reservatieaanvraag</li></ul>
+        </div>
+        <div class="px"><b data-i="t3_px">vanaf €&nbsp;1.290</b><span class="mono mute" data-i="t3_pn">tot €&nbsp;1.490, afhankelijk van het project</span></div>
+      </article>
+      <article class="orow trow fade">
+        <div>
+          <span class="tag mono mute" data-i="tb_tag">Online verkopen</span>
+          <h3 data-i="tb_t">Webshop</h3>
+        </div>
+        <div class="col2">
+          <p class="d mute" data-i="tb_p">Een Shopify-webshop die klaar is om betalingen te ontvangen, voor zaken die producten verkopen.</p>
+          <ul><li data-i="tb_l1">Tot 20 producten, betaling met Bancontact en kaart</li><li data-i="tb_l2">Levering of afhaling in de winkel, wettelijke pagina's voor online verkoop</li><li data-i="tb_l3">1 uur uitleg bij de oplevering</li></ul>
+        </div>
+        <div class="px"><b data-i="tb_px">€&nbsp;1.590</b><span class="mono mute" data-i="tb_pn">eenmalig · Shopify-abonnement voor uw rekening</span></div>
+      </article>
+      <article class="orow trow fade">
+        <div>
+          <span class="tag mono mute" data-i="t4_tag">Na de lancering</span>
+          <h3 data-i="t4_t">Maandelijks onderhoud</h3>
+        </div>
+        <div class="col2">
+          <p class="d mute" data-i="t4_p">Ik houd uw website up-to-date, u houdt de touwtjes in handen.</p>
+          <ul><li data-i="t4_l1">Hosting en domeinnaam</li><li data-i="t4_l2">30 min aanpassingen per maand</li><li data-i="t4_l3">Openingsuren, menukaart, vakantie: één bericht volstaat</li></ul>
+        </div>
+        <div class="px"><b data-i="t4_px">vanaf €&nbsp;29</b><span class="mono mute" data-i="t4_pn">per maand, tot €&nbsp;39</span></div>
+      </article>
+    </div>
+    <p class="tnote mute fade" data-i="t_note">Prijzen in euro. Aanpassingen buiten het pakket: €&nbsp;45 per uur. Abonnementen op tools van derden (webshop, e-mailing, apps) lopen op uw naam en zijn voor uw rekening. Gratis offerte, vrijblijvend.</p>
+    <div class="upsell fade">
+      <p data-i="t_up">Een grotere webshop, of een <b>Mailchimp-nieuwsbrief</b> om uw klanten terug te winnen (feestdagen, verjaardagen, nieuwigheden)? De prijs hangt af van uw zaak: offerte na een gesprek van 20 minuten.</p>
+      <a href="#contact" class="btn pri mag"><span data-i="t_cta">Offerte aanvragen</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="realisations" data-theme="dark">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="big" data-split="" data-i="w_title">Echte zaken, <em>vlak bij huis.</em></h2>
+      <span class="mono" data-i="w_eyebrow">Projecten</span>
+    </div>
+
+    <article class="proj fade">
+      <a class="shot" href="https://nathanmoitie.github.io/flohair-apercu/" target="_blank" rel="noopener" data-cur="w_cur1" data-al="w1_al" aria-label="Bekijk de website van Flo Hair Artist (opent in een nieuw tabblad)">
+        <span class="num mono">01</span>
+        <div class="frame"><video muted="" loop="" playsinline="" preload="none" poster="/video/flo-poster.jpg" data-src="/video/flo.mp4" aria-hidden="true" tabindex="-1" width="1120" height="700"></video></div>
+      </a>
+      <div class="info">
+        <span class="mono" data-i="w1_m">Kapsalon · 2026</span>
+        <h3>Flo Hair <em>Artist</em></h3>
+        <p class="k" data-i="w1_k">De website van een kapsalon, met een openingsanimatie op maat.</p>
+        <div class="chips"><span class="live" data-i="w1_s">Live voorbeeld</span><span data-i="w1_c1">Website</span><span data-i="w1_c2">Micro-interacties</span><span data-i="w1_c3">Mobile first</span></div>
+        <a class="visit mono" href="https://nathanmoitie.github.io/flohair-apercu/" target="_blank" rel="noopener"><span data-i="w_visit">Bekijk de website<span class="sr"> Flo Hair Artist (nieuw tabblad)</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M6 18L18 6M8 6h10v10"></path></svg></a>
+      </div>
+    </article>
+
+    <article class="proj rev fade">
+      <div class="shot" data-cur="w_cur2" role="img" data-al="w2_al" aria-label="Videovoorbeeld van de website van The Ball, in opbouw">
+        <span class="num mono">02</span>
+        <div class="frame"><video muted="" loop="" playsinline="" preload="none" poster="/video/ball-poster.jpg" data-src="/video/ball.mp4" aria-hidden="true" tabindex="-1" width="1120" height="700"></video></div>
+      </div>
+      <div class="info">
+        <span class="mono" data-i="w2_m">Bar-restaurant · Edingen</span>
+        <h3>The <em>Ball</em></h3>
+        <p class="k" data-i="w2_k">Website en reservatieaanvragen voor een sportbar-restaurant, met 3D.</p>
+        <div class="chips"><span data-i="w2_s">In opbouw</span><span data-i="w2_c1">Reservatie</span><span data-i="w2_c2">3D</span><span data-i="w2_c3">FR · NL</span></div>
+      </div>
+    </article>
+
+    <div class="cf-wrap fade">
+      <div class="cf-head">
+        <h3 class="big" data-i="g_title">In <em>de details.</em></h3>
+        <div class="cf-tools">
+          <span class="mono" data-i="g_eyebrow">Voorbeeld van de pagina's</span>
+          <button class="cf-pp mono" id="cfPP" type="button" data-state="playing"><svg class="i-pause" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><rect x="1.5" y="1" width="3.2" height="10"></rect><rect x="7.3" y="1" width="3.2" height="10"></rect></svg><svg class="i-play" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2 1l9 5-9 5z"></path></svg><span></span></button>
+        </div>
+      </div>
+      <div class="cf" id="cf" tabindex="0" role="group" aria-roledescription="carousel" data-al="g_label" aria-label="Galerij met pagina's van Flo Hair Artist en The Ball">
+        <div class="cf-stage" id="cfStage"></div>
+        <button class="cf-btn prev" type="button" data-al="g_prev" aria-label="Vorige"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M20 12H4M10 6l-6 6 6 6"></path></svg></button>
+        <button class="cf-btn next" type="button" data-al="g_next" aria-label="Volgende"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></button>
+      </div>
+      <p class="cf-cap mono" id="cfCap" aria-live="off"></p>
+    </div>
+    <div class="cta-band"><p data-i="r_cta">Uw zaak kan <em>de volgende zijn.</em></p><a href="#contact" class="btn pri mag"><span data-i="h_cta1">Maak een afspraak</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></a></div>
+  </div>
+</section>
+
+<section id="methode" data-theme="paper">
+  <div class="wrap">
+    <div class="sec-h">
+      <h2 class="big" data-split="" data-i="p_title">Eenvoudig, snel, <em>zonder verrassingen.</em></h2>
+      <span class="mono" data-i="p_eyebrow">Hoe het werkt</span>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3 data-i="p1_t">We praten</h3><p data-i="p1_p">Een gratis gesprek om uw zaak, uw klanten en de gewenste veranderingen te begrijpen.</p></div>
+      <div class="step"><span class="n">2</span><h3 data-i="p2_t">Ik toon het u</h3><p data-i="p2_p">Een concreet ontwerp vóór ik begin te bouwen, zodat we samen stijl en inhoud goedkeuren.</p></div>
+      <div class="step"><span class="n">3</span><h3 data-i="p3_t">Online gaan</h3><p data-i="p3_p">De website wordt gepubliceerd, gekoppeld aan uw domeinnaam en getest op mobiel en op computer.</p></div>
+      <div class="step"><span class="n">4</span><h3 data-i="p4_t">We gaan verder</h3><p data-i="p4_p">Aanpassingen, nieuwe inhoud en daarna een nieuwsbrief om klanten terug te winnen, wanneer u er klaar voor bent.</p></div>
+    </div>
+    <div class="faq fade" id="faq">
+      <h3 class="big" data-i="fq_title">Veelgestelde <em>vragen.</em></h3>
+      <details><summary><span data-i="fq1">Hoeveel kost het?</span><i aria-hidden="true"></i></summary><p data-i="fa1">Mijn tarieven staan hierboven: van €&nbsp;590 (lanceringsprijs) tot €&nbsp;1.490 voor een website en €&nbsp;1.590 voor een webshop. De definitieve prijs hangt af van uw project en wordt bevestigd in een schriftelijke offerte, gratis en vrijblijvend, vóór er iets begint.</p></details>
+      <details><summary><span data-i="fq2">Hoe lang duurt het voor mijn website online staat?</span><i aria-hidden="true"></i></summary><p data-i="fa2">Een website is meestal in 2 tot 4 weken klaar. De termijn hangt vooral af van uw teksten en foto's en wordt bevestigd in de offerte.</p></details>
+      <details><summary><span data-i="fq3">Ik heb al een website. Kunt u die overnemen?</span><i aria-hidden="true"></i></summary><p data-i="fa3">Ja. We bekijken eerst wat goed werkt en wat beter opnieuw gemaakt wordt, en ik zeg u dat eerlijk in plaats van alles voor niets opnieuw op te bouwen.</p></details>
+      <details><summary><span data-i="fq4">Van wie zijn de website en de domeinnaam?</span><i aria-hidden="true"></i></summary><p data-i="fa4">De domeinnaam wordt op uw naam geregistreerd, zodat de website van u blijft. Met het maandelijks onderhoud worden hosting en domeinnaam voor u beheerd; ik leg u de opties en hun kostprijs uit voor we kiezen.</p></details>
+      <details><summary><span data-i="fq5">Ik ben niet technisch aangelegd.</span><i aria-hidden="true"></i></summary><p data-i="fa5">Dat is net de bedoeling: één aanspreekpunt, eenvoudige uitleg en geen jargon.</p></details>
+      <details><summary><span data-i="fq6">Wat omvat het maandelijks onderhoud?</span><i aria-hidden="true"></i></summary><p data-i="fa6">Vanaf €&nbsp;29 per maand (tot €&nbsp;39, afhankelijk van de website): hosting, de domeinnaam en 30 minuten aanpassingen per maand, bijvoorbeeld uw openingsuren, menukaart of vakantie. Aanpassingen buiten het pakket worden aangerekend aan €&nbsp;45 per uur.</p></details>
+      <details><summary><span data-i="fq7">Wat omvat de webshop, en wat betaal ik daarnaast?</span><i aria-hidden="true"></i></summary><p data-i="fa7">De Shopify-webshop van €&nbsp;1.590 omvat tot 20 producten, betaling met Bancontact en kaart, levering of afhaling in de winkel, de wettelijke pagina's voor online verkoop en 1 uur uitleg bij de oplevering. Het Shopify-abonnement blijft op uw naam en voor uw rekening: ik geef u het bedrag voor we starten.</p></details>
+      <details><summary><span data-i="fq8">Kunt u mijn nieuwsbrief beheren?</span><i aria-hidden="true"></i></summary><p data-i="fa8">Ja, met Mailchimp: ik zet uw nieuwsbrief en uw klantenopvolging op, bijvoorbeeld voor de feestdagen, een verjaardag of een nieuwigheid. Het Mailchimp-abonnement is voor uw rekening en mijn dienst wordt op offerte geprijsd. Uw contacten moeten ermee hebben ingestemd uw e-mails te ontvangen; ik leg u uit hoe u dat aanpakt.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="apropos" data-theme="dark">
+  <div class="wrap">
+    <span class="mono mute" data-i="a_eyebrow" style="display:block;margin-bottom:2rem">Over mij</span>
+    <p class="about-t big" id="about" data-sw="" data-i="a_text">Ik ben Nathan, oprichter van Vicino AI in Edingen. Vicino betekent <em>dichtbij</em> in het Italiaans, en dat is precies wat ik verkoop: een website of webshop gemaakt door iemand uit de buurt, die uw klanten kent omdat hij ze elke dag tegenkomt. Opgeleid in e-business aan de EPHEC zet ik die tools in voor de zaken van hier, zonder jargon en zonder tussenpersoon.</p>
+    <div class="facts fade"><span data-i="a_f1">Gevestigd in Edingen</span><span data-i="a_f2">E-business · EPHEC</span><span data-i="a_f3">Français · English</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact" data-theme="terra">
+  <div class="wrap">
+    <h2 class="big" data-split="" data-i="c_title">Zullen we <em>praten?</em></h2>
+    <p class="sub" data-i="c_lead">Vertel me in enkele regels wat u wilt verbeteren. Ik neem contact met u op voor een gesprek van twintig minuten, vrijblijvend.</p>
+    <div class="c-grid">
+      <div>
+        <a href="mailto:contact@vicinoai.com" class="mail">contact@vicinoai.com</a>
+        <p class="c-info mono" data-i="c_info">Edingen, België · Français · English · <a href="tel:+32472378315">+32 472 37 83 15</a></p>
+        <div class="book" id="book" hidden="">
+          <h3 class="book-t" data-i="b_title">Boek <em>een gesprek</em></h3>
+          <p class="note book-s" data-i="b_sub">Kies een tijdstip en vul daarna het formulier in: ik bevestig de afspraak per e-mail.</p>
+          <div class="b-days" id="bDays" role="group" data-al="b_days_al" aria-label="Beschikbare dagen"></div>
+          <div class="b-slots" id="bSlots" role="group" data-al="b_slots_al" aria-label="Beschikbare tijdstippen"></div>
+          <p class="note" id="bHint" aria-live="polite"></p>
+        </div>
+      </div>
+      <form id="f" aria-describedby="fstat">
+        <p class="recap" id="fRecap" hidden=""><span id="fRecapT"></span><button type="button" class="copy mono" id="fRecapX" data-i="b_change">Wijzigen</button></p>
+        <div class="row">
+          <label class="fld"><span data-i="f_name">Uw naam</span><input name="n" required="" autocomplete="name"></label>
+          <label class="fld"><span data-i="f_mail">Uw e-mailadres</span><input name="e" type="email" required="" autocomplete="email" inputmode="email"></label>
+        </div>
+        <div class="row">
+          <label class="fld"><span data-i="f_tel">Telefoon (optioneel)</span><input name="p" type="tel" autocomplete="tel" inputmode="tel"></label>
+          <label class="fld"><span data-i="f_type">Soort project</span><select name="t">
+            <option value="local" data-i="f_o1">Lokale zaak</option>
+            <option value="ecom" data-i="f_o2">Webshop / kmo</option>
+            <option value="other" data-i="f_o3">Andere</option>
+          </select></label>
+        </div>
+        <label class="fld"><span data-i="f_src">Hoe hebt u mij leren kennen? (optioneel)</span><select name="s">
+          <option value="" data-i="f_s0">—</option>
+          <option value="google" data-i="f_s1">Zoeken op Google</option>
+          <option value="instagram">Instagram</option>
+          <option value="facebook">Facebook</option>
+          <option value="bouche" data-i="f_s2">Mond-tot-mondreclame</option>
+          <option value="salon" data-i="f_s3">Beurs, evenement</option>
+          <option value="partenaire" data-i="f_s4">Partner, netwerk</option>
+          <option value="autre" data-i="f_s5">Andere</option>
+        </select></label>
+        <label class="fld"><span data-i="f_msg">Uw project in enkele woorden</span><textarea name="m" required=""></textarea></label>
+        <label class="hp" aria-hidden="true"><span data-i="f_hp">Niet invullen</span><input name="website" tabindex="-1" autocomplete="off"></label>
+        <div class="f-act">
+          <button class="btn pri pulse mag" type="submit"><span data-i="f_send">Verzenden</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg></button>
+          <span class="note" data-i="f_note">Uw bericht komt rechtstreeks bij mij terecht.</span>
+        </div>
+        <p class="note f-legal" data-i="f_legal">Door dit bericht te verzenden, gaat u ermee akkoord dat uw gegevens worden gebruikt om uw aanvraag te beantwoorden. <a href="#confidentialite" data-dlg="confidentialite">Privacybeleid</a>.</p>
+        <div class="fstat" id="fstat" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer data-theme="terra">
+  <div class="wrap foot">
+    <div class="brand"><svg class="vmark" viewBox="170 140 280 360" aria-hidden="true"><path class="vg" d="M195 163 L300 466 L405 163"></path><path class="vo" d="M221 183 L321 476 L422 183"></path></svg><div><span class="mono" style="letter-spacing:.28em;font-weight:500">Vicino AI</span><span class="tag2 mono" data-i="ft_tag">Een website die verkoopt, een zaak die draait.</span></div></div>
+    <div class="foot-r mono">
+      <span>© <span id="y">2026</span> Vicino AI · Enghien, BE</span>
+      <a href="https://www.instagram.com/vicinoagency/" target="_blank" rel="noopener">@vicinoagency<span class="sr" data-i="sr_new"> (nieuw tabblad)</span></a>
+      <a href="#mentions" data-dlg="mentions" data-i="ft_legal">Wettelijke vermeldingen</a>
+      <a href="#confidentialite" data-dlg="confidentialite" data-i="ft_priv">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="dlg" id="mentions" aria-labelledby="mentionsT"><div class="dlg-in"><button class="dlg-x mono" type="button" data-close="" data-i="lg_close">Sluiten ✕</button><h2 id="mentionsT" data-i="lg1_t">Wettelijke vermeldingen</h2><div data-i="lg1_b"><h3>Uitgever van de website</h3><ul class="idl"><li><span>Handelsnaam</span> Vicino AI</li><li><span>Verantwoordelijke</span> Nathan Moitié</li><li><span>Rechtsvorm</span> <b class="todo">Aan te vullen</b></li><li><span>Adres</span> Rue de Strihoux 25, 7850 Enghien, Belgique</li><li><span>E-mail</span> <a href="mailto:contact@vicinoai.com">contact@vicinoai.com</a></li><li><span>Telefoon</span> <a href="tel:+32472378315">+32 472 37 83 15</a></li><li><span>Ondernemingsnummer (KBO)</span> <b class="todo">Aan te vullen</b></li><li><span>btw-nummer</span> <b class="todo">Aan te vullen</b></li></ul><h3>Intellectuele eigendom</h3><p>De teksten, het logo en de lay-out van deze website behoren toe aan Vicino AI. De websites die in de sectie Projecten worden getoond, behoren toe aan hun respectieve eigenaars. Elke reproductie zonder schriftelijke toestemming is verboden.</p><h3>Aansprakelijkheid</h3><p>De informatie op deze website is indicatief en kan wijzigen. De website bevat links naar websites van derden, waarvoor Vicino AI niet verantwoordelijk is.</p><h3>Toepasselijk recht</h3><p>Op deze website is het Belgische recht van toepassing. Bij een geschil zijn de Belgische rechtbanken bevoegd, tenzij de wet anders bepaalt.</p></div></div></dialog>
+<dialog class="dlg" id="confidentialite" aria-labelledby="privT"><div class="dlg-in"><button class="dlg-x mono" type="button" data-close="" data-i="lg_close">Sluiten ✕</button><h2 id="privT" data-i="lg2_t">Privacybeleid</h2><div data-i="lg2_b"><p>Deze pagina legt uit welke persoonsgegevens via deze website worden verzameld en hoe ze worden gebruikt, in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG).</p><h3>Verwerkingsverantwoordelijke</h3><p>Nathan Moitié (Vicino AI), wiens gegevens vermeld staan in de <a href="#mentions" data-dlg="mentions">wettelijke vermeldingen</a>. Contact: <a href="mailto:contact@vicinoai.com">contact@vicinoai.com</a>.</p><h3>Verzamelde gegevens</h3><p>Uitsluitend wat u zelf verstuurt, via het contactformulier of per e-mail: naam, e-mailadres, telefoonnummer (optioneel) en de inhoud van uw bericht en, indien u ze opgeeft, het gekozen tijdstip voor het gesprek en hoe u mij hebt leren kennen.</p><h3>Waarom en op welke grondslag</h3><p>Om uw aanvraag te beantwoorden en, indien nodig, een offerte op te stellen (precontractuele maatregelen op uw verzoek, art. 6.1.b AVG), en nadien onze zakelijke relatie op te volgen (gerechtvaardigd belang, art. 6.1.f).</p><h3>Wie heeft toegang</h3><p>Alleen de verantwoordelijke van de website. De e-mailaanbieder die uw berichten ontvangt (Google Workspace) treedt op als technisch verwerker. De host van de website (GitHub Pages) ontvangt de IP-adressen van bezoekers in zijn technische logbestanden. Beide aanbieders zijn gevestigd in de Verenigde Staten, waardoor gegevens buiten de Europese Unie kunnen worden verwerkt.  Berichten en gespreksaanvragen die via het formulier worden verstuurd, worden ook opgeslagen in een spreadsheet van het Google Workspace-account van de verantwoordelijke van de website. Uw gegevens worden niet verkocht en niet gedeeld voor commerciële doeleinden.</p><h3>Hoe lang</h3><p>Gesprekken die tot niets leiden, worden na 12 maanden verwijderd. Als we samenwerken, worden de gegevens die nodig zijn voor het contract en voor de boekhoudkundige en wettelijke verplichtingen bewaard zolang de wet dat vereist.</p><h3>Uw rechten</h3><p>U kunt toegang tot uw gegevens vragen, de verbetering of het wissen ervan, de beperking van de verwerking, of u ertegen verzetten, door te schrijven naar <a href="mailto:contact@vicinoai.com">contact@vicinoai.com</a>.</p><h3>Klacht</h3><p>U kunt een klacht indienen bij de Gegevensbeschermingsautoriteit: Drukpersstraat 35, 1000 Brussel, <a href="mailto:contact@apd-gba.be">contact@apd-gba.be</a>, <a href="https://www.gegevensbeschermingsautoriteit.be" target="_blank" rel="noopener">gegevensbeschermingsautoriteit.be</a>.</p><h3>Cookies en trackers</h3><p>Deze website gebruikt geen advertentiecookies en geen tool voor bezoekersmeting. Ze laadt geen lettertypen, scripts of statistieken van externe diensten.</p></div></div></dialog>
+
+<div class="cur" id="cur"></div>
+
+<script>
+/*BEGIN-DATA*/
+/* ─────────────────────────────────────────────────────────────
+   COORDONNÉES LÉGALES : à compléter avant la mise en ligne.
+   Tout champ vide s'affiche « À compléter » dans les mentions
+   légales, et le script de build le signale.
+   ───────────────────────────────────────────────────────────── */
+const CONTACT_INFO={
+  email:'contact@vicinoai.com',
+  phone:'+32 472 37 83 15',        /* ex. +32 4xx xx xx xx : obligatoire pour un service en ligne */
+  owner:'Nathan Moitié',        /* prénom et nom du responsable */
+  legalForm:'',    /* ex. personne physique (indépendant) */
+  address:'Rue de Strihoux 25, 7850 Enghien, Belgique',      /* adresse de l'établissement (siège ou domicile déclaré) */
+  bce:'',          /* numéro d'entreprise BCE, ex. 0123.456.789 */
+  vat:'',          /* numéro de TVA (BE 0123.456.789) ou mention de franchise */
+  retention:'12 mois' /* durée de conservation des demandes sans suite : à valider */
+};
+const REQUIRED_INFO=['owner','legalForm','address','phone','bce','vat'];
+/* Calendrier d'appel : jours (1 = lundi … 7 = dimanche), heures de Bruxelles, durée en minutes.
+   Sans CRM, ces valeurs servent seules et chaque créneau est une demande que je confirme par e-mail.
+   Avec le CRM, ce sont les disponibilités des Réglages du CRM qui s'appliquent. */
+const CAL={jours:[1,2,3,4,5],debut:'09:00',fin:'18:00',duree:20,delai:24 /* heures de préavis minimum sans CRM */};
+/* Envoi direct du formulaire sans CRM : URL de l'application web Google Apps Script (se termine par /exec).
+   Les demandes arrivent par e-mail et dans une feuille Google Sheets ; les créneaux déjà demandés disparaissent du calendrier.
+   Laisser vide = le formulaire ouvre la messagerie du visiteur. Le CRM (ci-dessous), s'il est rempli, a la priorité. */
+const SHEET={url:'https://script.google.com/macros/s/AKfycbwK8rdbWNKVEElc1lcsjj9SxIZeSiU9GUxih_GlFXODlDk-nE51ope9Xxsu-fHW39QR/exec'};
+/* CRM (Supabase) : coller l'URL du projet et la clé publique (Project Settings → API Keys).
+   Laisser vide = pas de réservation en ligne, et le formulaire ouvre la messagerie comme avant. */
+const CRM={
+  url:'',      /* ex. https://abcdefgh.supabase.co */
+  anonKey:''   /* clé « publishable » (sb_publishable_…) ou « anon » : faite pour être publique. Jamais la clé « secret » / service_role */
+};
+const IDL={
+  fr:{name:'Dénomination',owner:'Responsable',legalForm:'Forme juridique',address:'Adresse',email:'E-mail',phone:'Téléphone',bce:'N° d’entreprise (BCE)',vat:'N° de TVA',todo:'À compléter'},
+  en:{name:'Business name',owner:'Responsible person',legalForm:'Legal form',address:'Address',email:'Email',phone:'Phone',bce:'Company number (BCE/KBO)',vat:'VAT number',todo:'To be completed'},
+  nl:{name:'Handelsnaam',owner:'Verantwoordelijke',legalForm:'Rechtsvorm',address:'Adres',email:'E-mail',phone:'Telefoon',bce:'Ondernemingsnummer (KBO)',vat:'btw-nummer',todo:'Aan te vullen'}
+};
+const telHref=p=>'tel:'+String(p).replace(/[^+\d]/g,'');
+function ident(l){
+  const L=IDL[l],c=CONTACT_INFO,row=(k,v)=>`<li><span>${L[k]}</span> ${v?v:'<b class="todo">'+L.todo+'</b>'}</li>`;
+  return '<ul class="idl">'+
+    row('name','Vicino AI')+row('owner',c.owner)+row('legalForm',c.legalForm)+row('address',c.address)+
+    row('email',`<a href="mailto:${c.email}">${c.email}</a>`)+
+    row('phone',c.phone?`<a href="${telHref(c.phone)}">${c.phone}</a>`:'')+
+    row('bce',c.bce)+row('vat',c.vat)+'</ul>';
+}
+/* choisit le texte de la langue courante : pt(l, français, anglais, néerlandais) */
+const pt=(l,fr,en,nl)=>l==='en'?en:l==='nl'?nl:fr;
+function retentionIn(l){
+  const r=String(CONTACT_INFO.retention||''),m=r.match(/^(\d+)\s*mois$/i);
+  if(!m)return r;
+  return pt(l,m[1]+' mois',m[1]+' months',m[1]+' maanden');
+}
+function fill(s,l){
+  const c=CONTACT_INFO,crm=CRM.url&&CRM.anonKey;
+  return s.replace(/\{\{(\w+)\}\}/g,(m,k)=>{
+    if(k==='ident')return ident(l);
+    if(k==='bookSub')return crm
+      ?pt(l,'Choisissez directement un créneau, puis complétez le formulaire : je vous appelle à l’heure choisie.','Pick a slot, then complete the form: I’ll call you at the chosen time.','Kies meteen een tijdstip en vul daarna het formulier in: ik bel u op het gekozen uur.')
+      :pt(l,'Choisissez un créneau, puis complétez le formulaire : je vous confirme le rendez-vous par e-mail.','Pick a slot, then complete the form: I’ll confirm it by email.','Kies een tijdstip en vul daarna het formulier in: ik bevestig de afspraak per e-mail.');
+    if(k==='bConfirm')return crm
+      ?pt(l,'Confirmer le rendez-vous','Confirm the appointment','De afspraak bevestigen')
+      :pt(l,'Demander ce créneau','Request this slot','Dit tijdstip aanvragen');
+    if(k==='formNote')return crm||SHEET.url
+      ?pt(l,'Votre message m’arrive directement.','Your message comes straight to me.','Uw bericht komt rechtstreeks bij mij terecht.')
+      :pt(l,'Ouvre votre messagerie avec le message prêt.','Opens your email app with the message ready.','Opent uw e-mailprogramma met het bericht klaar.');
+    if(k==='crmWho')return crm
+      ?pt(l,' Les demandes et réservations envoyées via le formulaire sont enregistrées chez Supabase, sur des serveurs situés dans l’Union européenne, qui intervient comme sous-traitant technique.',' Messages and bookings sent through the form are stored by Supabase, on servers located in the European Union, which acts as a technical processor.',' Berichten en reservaties die via het formulier worden verstuurd, worden opgeslagen bij Supabase, op servers in de Europese Unie, dat optreedt als technisch verwerker.')
+      :SHEET.url?pt(l,' Les demandes et réservations envoyées via le formulaire sont aussi enregistrées dans un tableur du compte Google Workspace du responsable du site.',' Messages and call requests sent through the form are also saved in a spreadsheet of the site owner’s Google Workspace account.',' Berichten en gespreksaanvragen die via het formulier worden verstuurd, worden ook opgeslagen in een spreadsheet van het Google Workspace-account van de verantwoordelijke van de website.'):'';
+    if(k==='crmData')return crm||SHEET.url
+      ?pt(l,' et, si vous les indiquez, le créneau d’appel choisi et la façon dont vous m’avez connu',' and, if you give them, the call slot you chose and how you heard about me',' en, indien u ze opgeeft, het gekozen tijdstip voor het gesprek en hoe u mij hebt leren kennen')
+      :'';
+    if(k==='retention')return retentionIn(l);
+    if(k==='phoneSep')return c.phone?` · <a href="${telHref(c.phone)}">${c.phone}</a>`:'';
+    return c[k]||'';
+  });
+}
+
+const T={
+fr:{
+nav_label:"Navigation principale",n_lang:"Langue",sk:"Aller au contenu",menu_open:"Ouvrir le menu",menu_close:"Fermer le menu",
+m_title:"Vicino AI · Sites web & e-commerce à Enghien, Belgique",
+m_desc:"Studio web à Enghien : sites vitrines, boutiques en ligne et newsletters e-mail pour les commerçants et PME de Belgique. Un seul interlocuteur.",
+n_offers:"Offres",n_work:"Projets",n_process:"Méthode",n_about:"À propos",n_cta:"Prendre rendez-vous",
+h_k1:"Studio web · Enghien, Belgique",h_k2:"Vicino = « proche » en italien",
+h_title:"Plus <em>près</em><span class='l2'>de vos clients.</span>",
+h_pre:"Je crée",h_cyc:["le site de votre salon.","la boutique qui vend la nuit.","la newsletter qui ramène vos clients."],
+h_lead:"Sites vitrines, boutiques en ligne et newsletters pour les commerçants et PME de Belgique. <b>Un seul interlocuteur</b>, pas de jargon, pas de modèle copié-collé.",
+h_cta1:"Prendre rendez-vous",h_reass:"Appel gratuit de 20 minutes · sans engagement",r_cta:"Votre commerce pourrait être <em>le prochain.</em>",h_cta2:"Voir les projets",h_m1:"Disponible pour de nouveaux projets",
+badge:"Fait à Enghien · Belgique · ",
+band:["Sites web","Boutiques en ligne","SEO","Newsletters","Réservation en ligne"],
+n_pricing:"Tarifs",t_eyebrow:"Tarifs",t_title:"Des prix <em>clairs,</em> avant le premier appel.",
+t1_tag:"3 premiers clients",t1_t:"Lancement",t1_p:"Je démarre, d'où ce prix. En échange : un avis Google, un témoignage et l'accord de présenter le projet.",t1_l1:"Site d'une page, adapté au mobile",t1_l2:"Lien de réservation (téléphone, formulaire ou votre outil)",t1_l3:"Fiche Google alignée sur le site",t1_px:"590 €",t1_pn:"une fois",
+t2_tag:"Commerce local",t2_t:"Essentiel",t2_p:"Le site complet d'un commerce, sur une seule page.",t2_l1:"Une langue, photos optimisées",t2_l2:"Formulaire de contact",t2_l3:"Mentions légales incluses",t2_px:"890 €",t2_pn:"une fois",
+t3_tag:"Pour aller plus loin",t3_t:"Complet",t3_p:"Un site de plusieurs pages pour présenter toute votre offre.",t3_l1:"Jusqu'à 5 pages, français et néerlandais",t3_l2:"Carte ou tarifs détaillés, galerie",t3_l3:"Demande de réservation",t3_px:"dès 1 290 €",t3_pn:"jusqu'à 1 490 € selon le projet",
+t4_tag:"Après la mise en ligne",t4_t:"Suivi mensuel",t4_p:"Je garde votre site à jour, vous gardez la main.",t4_l1:"Hébergement et nom de domaine",t4_l2:"30 min de mises à jour par mois",t4_l3:"Horaires, carte, congés : un message suffit",t4_px:"dès 29 €",t4_pn:"par mois, jusqu'à 39 €",
+tb_tag:"Vendre en ligne",tb_t:"Boutique en ligne",tb_p:"Une boutique Shopify prête à encaisser, pour les commerces qui vendent des produits.",tb_l1:"Jusqu'à 20 produits, paiement Bancontact et carte",tb_l2:"Livraison ou retrait en magasin, pages légales de vente en ligne",tb_l3:"1 h de prise en main",tb_px:"1 590 €",tb_pn:"une fois · abonnement Shopify à votre charge",
+t_note:"Prix en euros. Retouches en plus du forfait : 45 € de l'heure. Les abonnements d'outils tiers (boutique en ligne, e-mailing, applications) sont à votre nom et à votre charge. Devis gratuit et sans engagement.",
+t_up:"Une boutique plus grande, ou une <b>newsletter Mailchimp</b> pour relancer vos clients (fêtes, anniversaires, nouveautés) ? Le prix dépend de votre commerce : devis après un appel de 20 minutes.",t_cta:"Demander un devis",
+o_eyebrow:"Ce que je fais",o_title:"Deux <em>façons</em> de vous rapprocher du client.",
+o1_tag:"Commerces locaux",o1_t:"Un site qui donne envie de <em>pousser la porte.</em>",o1_p:"Salons, restaurants, bars, indépendants : une vitrine soignée, pensée pour le mobile et pour Google.",
+o1_l1:"Site vitrine sur mesure, rapide, bilingue",o1_l2:"Réservation ou demande de rendez-vous en ligne",o1_l3:"Fiche Google et présence locale optimisées",o1_l4:"Visuels et contenus prêts pour Instagram",
+o2_tag:"E-commerce & newsletter",o2_t:"Vendre en ligne, sans y passer <em>vos soirées.</em>",o2_p:"Pour les PME qui vendent sur internet : une boutique pensée pour convertir, un marketing qu'on peut mesurer.",
+o2_l1:"Boutique Shopify clé en main",o2_l2:"SEO et GEO : être mieux visible sur Google et dans les réponses des IA",o2_l3:"Publicités et campagnes orientées résultats",o2_l4:"Newsletter Mailchimp : relances pour les fêtes, anniversaires, nouveautés",
+o_up:"Une fois le site en ligne, on peut aussi <b>relancer vos clients par e-mail</b> : une newsletter Mailchimp pour les fêtes, un anniversaire, une nouveauté.",o_upcta:"Parler newsletter",
+w_visit:"Voir le site<span class='sr'> Flo Hair Artist (nouvel onglet)</span>",w_eyebrow:"Projets",w_title:"De vrais commerces, <em>près de chez moi.</em>",
+w_cur1:"Voir le site",w_cur2:"Bientôt en ligne",
+w1_al:"Voir le site Flo Hair Artist (s'ouvre dans un nouvel onglet)",w2_al:"Aperçu vidéo du site The Ball, en cours de réalisation",
+sr_new:" (nouvel onglet)",
+g_title:"Dans <em>le détail.</em>",g_eyebrow:"Aperçu des pages",g_label:"Galerie des pages de Flo Hair Artist et The Ball",
+g_prev:"Précédent",g_next:"Suivant",g_pause:"Pause",g_play:"Lecture",g_pause_l:"Mettre en pause le défilement automatique",g_play_l:"Relancer le défilement automatique",
+w1_m:"Coiffure · 2026",w1_k:"Le site d'un salon de coiffure, avec une animation d'ouverture faite sur mesure.",w1_s:"Aperçu en ligne",w1_c1:"Site vitrine",w1_c2:"Micro-interactions",w1_c3:"Mobile first",
+w2_m:"Bar-restaurant · Enghien",w2_k:"Site vitrine et demandes de réservation pour un bar-restaurant sportif, avec de la 3D.",w2_s:"En cours",w2_c1:"Réservation",w2_c2:"3D",w2_c3:"FR · NL",
+p_eyebrow:"Comment ça se passe",p_title:"Simple, rapide, <em>sans surprise.</em>",
+p1_t:"On se parle",p1_p:"Un appel gratuit pour comprendre votre activité, vos clients et ce que vous voulez changer.",
+p2_t:"Je vous montre",p2_p:"Une maquette concrète avant de construire, pour valider le style et les contenus ensemble.",
+p3_t:"Mise en ligne",p3_p:"Le site est publié, relié à votre nom de domaine et testé sur mobile et sur ordinateur.",
+p4_t:"On continue",p4_p:"Ajustements, nouveaux contenus, puis newsletter pour relancer vos clients quand vous êtes prêt.",
+fq_title:"Questions <em>fréquentes.</em>",
+fq1:"Combien ça coûte ?",fa1:"Mes tarifs sont affichés plus haut : de 590 € (tarif de lancement) à 1 490 € pour un site vitrine, et 1 590 € pour une boutique en ligne. Le prix final dépend de votre projet et il est confirmé dans un devis écrit, gratuit et sans engagement, avant de démarrer quoi que ce soit.",
+fq2:"Combien de temps pour avoir mon site ?",fa2:"Un site vitrine se construit généralement en 2 à 4 semaines. Le délai dépend surtout de vos textes et de vos photos, et il est confirmé dans le devis.",
+fq3:"J'ai déjà un site, vous pouvez le reprendre ?",fa3:"Oui. On regarde d'abord ce qui fonctionne et ce qui mérite d'être refait, et je vous le dis franchement plutôt que de tout reconstruire pour rien.",
+fq4:"Le site et le nom de domaine seront à qui ?",fa4:"Le nom de domaine se prend à votre nom, pour que le site reste le vôtre. Avec le suivi mensuel, l'hébergement et le nom de domaine sont gérés pour vous ; je vous explique les options et leur coût avant de choisir.",
+fq5:"Je ne suis pas à l'aise avec la technique.",fa5:"C'est précisément le but : un seul interlocuteur, des explications simples, et pas de jargon.",
+fq6:"Que comprend le suivi mensuel ?",fa6:"À partir de 29 € par mois (jusqu'à 39 € selon le site) : l'hébergement, le nom de domaine et 30 minutes de mises à jour par mois, par exemple vos horaires, votre carte ou vos congés. Les retouches en plus du forfait sont facturées 45 € de l'heure.",
+fq7:"Que comprend la boutique en ligne, et que dois-je payer à côté ?",fa7:"La boutique Shopify à 1 590 € comprend jusqu'à 20 produits, le paiement par Bancontact et par carte, la livraison ou le retrait en magasin, les pages légales de vente en ligne et 1 heure de prise en main. L'abonnement Shopify reste à votre nom et à votre charge : je vous indique son montant avant de démarrer.",
+fq8:"Pouvez-vous gérer ma newsletter ?",fa8:"Oui, avec Mailchimp : je mets en place votre newsletter et vos relances clients, par exemple pour les fêtes, un anniversaire ou une nouveauté. L'abonnement Mailchimp est à votre charge et le prix de ma prestation est donné sur devis. Vos contacts doivent avoir accepté de recevoir vos e-mails, je vous explique comment faire.",
+a_eyebrow:"À propos",
+a_text:"Je suis Nathan, fondateur de Vicino AI à Enghien. Vicino veut dire <em>proche</em> en italien, et c'est exactement ce que je vends : un site ou une boutique en ligne créés par quelqu'un du coin, qui connaît vos clients parce qu'il les croise tous les jours. Formé en e-business à l'EPHEC, je mets ces outils au service des commerces d'ici, sans jargon et sans intermédiaire.",
+a_f1:"Basé à Enghien",a_f2:"E-business · EPHEC",a_f3:"Français · English",
+c_title:"On en <em>parle ?</em>",c_lead:"Dites-moi en quelques lignes ce que vous voulez améliorer. Je vous recontacte pour un appel de vingt minutes, sans engagement.",
+c_info:"Enghien, Belgique · Français · English{{phoneSep}}",
+f_hp:"Ne pas remplir",f_name:"Votre nom",f_mail:"Votre e-mail",f_tel:"Téléphone (facultatif)",f_type:"Type de projet",f_msg:"Votre projet en quelques mots",
+f_o1:"Commerce local",f_o2:"E-commerce / PME",f_o3:"Autre",f_send:"Envoyer",
+f_src:"Comment m’avez-vous connu ? (facultatif)",f_s0:"—",f_s1:"Recherche Google",f_s2:"Bouche-à-oreille",f_s3:"Salon, événement",f_s4:"Partenaire, réseau",f_s5:"Autre",
+b_title:"Réserver <em>un appel</em>",b_sub:"{{bookSub}}",b_days_al:"Jours disponibles",b_slots_al:"Créneaux disponibles",b_change:"Changer",b_confirm:"{{bConfirm}}",
+f_note:"{{formNote}}",
+f_legal:"En envoyant ce message, vous acceptez que vos données servent à répondre à votre demande. <a href=\"#confidentialite\" data-dlg=\"confidentialite\">Politique de confidentialité</a>.",
+f_after:"Votre messagerie devrait s'ouvrir. Sinon, écrivez directement à <b>{{email}}</b>.",f_copy:"Copier l'adresse",f_copied:"Adresse copiée ✓",
+ft_tag:"Un site qui vend, un business qui tourne.",ft_legal:"Mentions légales",ft_priv:"Confidentialité",lg_close:"Fermer ✕",
+lg1_t:"Mentions légales",
+lg1_b:"<h3>Éditeur du site</h3>{{ident}}<h3>Propriété intellectuelle</h3><p>Les textes, le logo et la mise en page de ce site appartiennent à Vicino AI. Les sites présentés dans la section Projets appartiennent à leurs propriétaires respectifs. Toute reproduction sans autorisation écrite est interdite.</p><h3>Responsabilité</h3><p>Les informations de ce site sont données à titre indicatif et peuvent évoluer. Le site contient des liens vers des sites tiers, dont Vicino AI n'est pas responsable.</p><h3>Droit applicable</h3><p>Le droit belge s'applique à ce site. En cas de litige, les tribunaux belges sont compétents, sauf disposition légale contraire.</p>",
+lg2_t:"Politique de confidentialité",
+lg2_b:"<p>Cette page explique quelles données personnelles sont collectées via ce site et comment elles sont utilisées, conformément au règlement général sur la protection des données (RGPD).</p><h3>Responsable du traitement</h3><p>Nathan Moitié (Vicino AI), dont les coordonnées figurent dans les <a href=\"#mentions\" data-dlg=\"mentions\">mentions légales</a>. Contact : <a href=\"mailto:{{email}}\">{{email}}</a>.</p><h3>Données collectées</h3><p>Uniquement ce que vous envoyez vous-même, via le formulaire de contact ou par e-mail : nom, adresse e-mail, téléphone (facultatif) et contenu de votre message{{crmData}}.</p><h3>Pourquoi et sur quelle base</h3><p>Pour répondre à votre demande et, le cas échéant, préparer un devis (mesures précontractuelles prises à votre demande, art. 6.1.b du RGPD), puis suivre notre relation professionnelle (intérêt légitime, art. 6.1.f).</p><h3>Qui y a accès</h3><p>Uniquement le responsable du site. Le fournisseur de messagerie qui reçoit vos e-mails (Google Workspace) intervient comme sous-traitant technique. L’hébergeur du site (GitHub Pages) reçoit l’adresse IP des visiteurs dans ses journaux techniques. Ces deux prestataires sont établis aux États-Unis : des données peuvent donc être traitées hors de l’Union européenne. {{crmWho}} Vos données ne sont ni vendues ni partagées à des fins commerciales.</p><h3>Combien de temps</h3><p>Les échanges sans suite sont supprimés après {{retention}}. Si nous travaillons ensemble, les données nécessaires au contrat et aux obligations comptables et légales sont conservées aussi longtemps que la loi l'exige.</p><h3>Vos droits</h3><p>Vous pouvez demander l'accès à vos données, leur rectification ou leur effacement, la limitation du traitement, ou vous y opposer, en écrivant à <a href=\"mailto:{{email}}\">{{email}}</a>.</p><h3>Réclamation</h3><p>Vous pouvez introduire une plainte auprès de l'Autorité de protection des données : Rue de la Presse 35, 1000 Bruxelles, <a href=\"mailto:contact@apd-gba.be\">contact@apd-gba.be</a>, <a href=\"https://www.autoriteprotectiondonnees.be\" target=\"_blank\" rel=\"noopener\">autoriteprotectiondonnees.be</a>.</p><h3>Cookies et traceurs</h3><p>Ce site n'utilise aucun cookie publicitaire ni outil de mesure d'audience. Il ne charge ni police, ni script, ni statistique provenant de services tiers.</p>"
+},
+en:{
+nav_label:"Main navigation",n_lang:"Language",sk:"Skip to content",menu_open:"Open menu",menu_close:"Close menu",
+m_title:"Vicino AI · Websites & e-commerce in Enghien, Belgium",
+m_desc:"Web studio in Enghien, Belgium: showcase sites, online shops and e-mail newsletters for Belgian shopkeepers and small businesses. One point of contact.",
+n_offers:"Services",n_work:"Work",n_process:"Process",n_about:"About",n_cta:"Book a call",
+h_k1:"Web studio · Enghien, Belgium",h_k2:"Vicino = “close” in Italian",
+h_title:"<em>Closer</em><span class='l2'>to your customers.</span>",
+h_pre:"I build",h_cyc:["your salon's website.","the shop that sells at night.","the newsletter that brings customers back."],
+h_lead:"Websites, online shops and newsletters for Belgian shopkeepers and small businesses. <b>One point of contact</b>, no jargon, no copy-paste template.",
+h_cta1:"Book a call",h_reass:"Free 20-minute call · no strings attached",r_cta:"Your business could be <em>next.</em>",h_cta2:"See the work",h_m1:"Open to new projects",
+badge:"Made in Enghien · Belgium · ",
+band:["Websites","Online shops","SEO","Newsletters","Online booking"],
+n_pricing:"Pricing",t_eyebrow:"Pricing",t_title:"<em>Clear</em> prices, before the first call.",
+t1_tag:"First 3 clients",t1_t:"Launch",t1_p:"I'm just starting out, hence this price. In return: a Google review, a testimonial and your OK to show the project.",t1_l1:"One-page site, mobile-friendly",t1_l2:"Booking link (phone, form or your own tool)",t1_l3:"Google profile aligned with the site",t1_px:"€590",t1_pn:"one-off",
+t2_tag:"Local business",t2_t:"Essential",t2_p:"A business's full site on a single page.",t2_l1:"One language, optimised photos",t2_l2:"Contact form",t2_l3:"Legal notices included",t2_px:"€890",t2_pn:"one-off",
+t3_tag:"Going further",t3_t:"Complete",t3_p:"A multi-page site to present your whole offer.",t3_l1:"Up to 5 pages, French and Dutch",t3_l2:"Menu or detailed prices, gallery",t3_l3:"Booking request",t3_px:"from €1,290",t3_pn:"up to €1,490 depending on the project",
+t4_tag:"After launch",t4_t:"Monthly care",t4_p:"I keep your site up to date, you stay in control.",t4_l1:"Hosting and domain name",t4_l2:"30 min of updates per month",t4_l3:"Opening hours, menu, holidays: one message is enough",t4_px:"from €29",t4_pn:"per month, up to €39",
+tb_tag:"Sell online",tb_t:"Online store",tb_p:"A Shopify store ready to take payments, for businesses that sell products.",tb_l1:"Up to 20 products, Bancontact and card payments",tb_l2:"Delivery or in-store pickup, legal pages for online sales",tb_l3:"1 h hands-on training",tb_px:"€1,590",tb_pn:"one-off · Shopify subscription at your cost",
+t_note:"Prices in euros. Changes beyond the package: €45 per hour. Third-party tool subscriptions (online store, e-mailing, apps) are in your name and at your cost. Free quote, no commitment.",
+t_up:"Need a bigger store, or a <b>Mailchimp newsletter</b> to win your customers back (holidays, birthdays, new arrivals)? The price depends on your business: quote after a 20-minute call.",t_cta:"Ask for a quote",
+o_eyebrow:"What I do",o_title:"Two <em>ways</em> to get closer to your customers.",
+o1_tag:"Local businesses",o1_t:"A website that makes people want to <em>walk in.</em>",o1_p:"Salons, restaurants, bars, independents: a polished storefront built for mobile and for Google.",
+o1_l1:"Custom, fast, bilingual showcase site",o1_l2:"Online booking or appointment requests",o1_l3:"Google profile and local presence optimised",o1_l4:"Visuals and content ready for Instagram",
+o2_tag:"E-commerce & newsletter",o2_t:"Sell online without giving up <em>your evenings.</em>",o2_p:"For small businesses selling on the internet: a shop built to convert, marketing you can measure.",
+o2_l1:"Turnkey Shopify store",o2_l2:"SEO and GEO: be more visible on Google and in AI assistants' answers",o2_l3:"Ads and results-driven campaigns",o2_l4:"Mailchimp newsletter: follow-ups for holidays, birthdays, new arrivals",
+o_up:"Once the site is live, we can also <b>follow up with your customers by e-mail</b>: a Mailchimp newsletter for the holidays, a birthday, something new.",o_upcta:"Talk newsletter",
+w_visit:"Visit the site<span class='sr'> Flo Hair Artist (new tab)</span>",w_eyebrow:"Work",w_title:"Real shops, <em>right around here.</em>",
+w_cur1:"Visit the site",w_cur2:"Coming soon",
+w1_al:"Visit the Flo Hair Artist site (opens in a new tab)",w2_al:"Video preview of The Ball website, in progress",
+sr_new:" (new tab)",
+g_title:"In <em>the details.</em>",g_eyebrow:"Page previews",g_label:"Gallery of Flo Hair Artist and The Ball pages",
+g_prev:"Previous",g_next:"Next",g_pause:"Pause",g_play:"Play",g_pause_l:"Pause the automatic slideshow",g_play_l:"Resume the automatic slideshow",
+w1_m:"Hair salon · 2026",w1_k:"A hair salon's website, with a custom opening animation.",w1_s:"Live preview",w1_c1:"Showcase site",w1_c2:"Micro-interactions",w1_c3:"Mobile first",
+w2_m:"Bar-restaurant · Enghien",w2_k:"Showcase site and booking requests for a sports bar-restaurant, with 3D.",w2_s:"In progress",w2_c1:"Booking",w2_c2:"3D",w2_c3:"FR · NL",
+p_eyebrow:"How it works",p_title:"Simple, fast, <em>no surprises.</em>",
+p1_t:"We talk",p1_p:"A free call to understand your business, your customers and what you want to change.",
+p2_t:"I show you",p2_p:"A concrete mockup before building, so we agree on style and content together.",
+p3_t:"Go live",p3_p:"The site is published, connected to your domain and tested on mobile and desktop.",
+p4_t:"We keep going",p4_p:"Tweaks, new content, then a newsletter to win customers back whenever you're ready.",
+fq_title:"Frequently asked <em>questions.</em>",
+fq1:"How much does it cost?",fa1:"My prices are listed above: from €590 (launch price) to €1,490 for a showcase site, and €1,590 for an online store. The final price depends on your project and is confirmed in a written quote, free and with no commitment, before anything starts.",
+fq2:"How long until my site is live?",fa2:"A showcase site usually takes 2 to 4 weeks. The timing mostly depends on your texts and photos, and it is confirmed in the quote.",
+fq3:"I already have a website. Can you take it over?",fa3:"Yes. We first look at what works and what deserves a redo, and I'll tell you frankly rather than rebuild everything for nothing.",
+fq4:"Who will own the site and the domain name?",fa4:"The domain name is registered in your name, so the site stays yours. With the monthly care plan, hosting and the domain name are handled for you; I explain the options and their cost before we choose.",
+fq5:"I'm not comfortable with tech.",fa5:"That's exactly the point: one point of contact, plain explanations, no jargon.",
+fq6:"What does the monthly care plan include?",fa6:"From €29 a month (up to €39 depending on the site): hosting, the domain name and 30 minutes of updates per month, for example your opening hours, menu or holidays. Changes beyond the plan are billed at €45 per hour.",
+fq7:"What does the online store include, and what do I pay on top?",fa7:"The €1,590 Shopify store includes up to 20 products, Bancontact and card payments, delivery or in-store pickup, the legal pages for online sales and 1 hour of hands-on training. The Shopify subscription stays in your name and at your cost: I tell you the amount before we start.",
+fq8:"Can you handle my newsletter?",fa8:"Yes, with Mailchimp: I set up your newsletter and customer follow-ups, for example for the holidays, a birthday or something new. The Mailchimp subscription is at your cost and my service is priced by quote. Your contacts must have agreed to receive your e-mails, and I explain how.",
+a_eyebrow:"About",
+a_text:"I'm Nathan, founder of Vicino AI in Enghien. Vicino means <em>close</em> in Italian, and that's exactly what I sell: a website or online shop built by someone local, who knows your customers because he runs into them every day. Trained in e-business at EPHEC, I put these tools to work for local businesses, with no jargon and no middleman.",
+a_f1:"Based in Enghien",a_f2:"E-business · EPHEC",a_f3:"Français · English",
+c_title:"Shall we <em>talk?</em>",c_lead:"Tell me in a few lines what you'd like to improve. I'll get back to you for a twenty-minute call, no strings attached.",
+c_info:"Enghien, Belgium · Français · English{{phoneSep}}",
+f_hp:"Do not fill in",f_name:"Your name",f_mail:"Your email",f_tel:"Phone (optional)",f_type:"Project type",f_msg:"Your project in a few words",
+f_o1:"Local business",f_o2:"E-commerce / SME",f_o3:"Other",f_send:"Send",
+f_src:"How did you hear about me? (optional)",f_s0:"—",f_s1:"Google search",f_s2:"Word of mouth",f_s3:"Trade show, event",f_s4:"Partner, network",f_s5:"Other",
+b_title:"Book <em>a call</em>",b_sub:"{{bookSub}}",b_days_al:"Available days",b_slots_al:"Available time slots",b_change:"Change",b_confirm:"{{bConfirm}}",
+f_note:"{{formNote}}",
+f_legal:"By sending this message, you agree that your data is used to answer your request. <a href=\"#confidentialite\" data-dlg=\"confidentialite\">Privacy policy</a>.",
+f_after:"Your email app should open. If not, write directly to <b>{{email}}</b>.",f_copy:"Copy address",f_copied:"Address copied ✓",
+ft_tag:"A site that sells, a business that runs.",ft_legal:"Legal notice",ft_priv:"Privacy",lg_close:"Close ✕",
+lg1_t:"Legal notice",
+lg1_b:"<h3>Site publisher</h3>{{ident}}<h3>Intellectual property</h3><p>The texts, logo and layout of this site belong to Vicino AI. The sites shown in the Work section belong to their respective owners. Any reproduction without written permission is prohibited.</p><h3>Liability</h3><p>The information on this site is indicative and may change. The site links to third-party sites for which Vicino AI is not responsible.</p><h3>Applicable law</h3><p>Belgian law applies to this site. In case of dispute, Belgian courts have jurisdiction, unless the law provides otherwise.</p>",
+lg2_t:"Privacy policy",
+lg2_b:"<p>This page explains which personal data is collected through this site and how it is used, in line with the General Data Protection Regulation (GDPR).</p><h3>Data controller</h3><p>Nathan Moitié (Vicino AI), whose details are in the <a href=\"#mentions\" data-dlg=\"mentions\">legal notice</a>. Contact: <a href=\"mailto:{{email}}\">{{email}}</a>.</p><h3>Data collected</h3><p>Only what you send yourself, through the contact form or by email: name, email address, phone number (optional) and the content of your message{{crmData}}.</p><h3>Why, and on what basis</h3><p>To answer your request and, where relevant, prepare a quote (pre-contractual steps taken at your request, art. 6.1.b GDPR), then to follow our business relationship (legitimate interest, art. 6.1.f).</p><h3>Who has access</h3><p>Only the person responsible for the site. The email provider that receives your messages (Google Workspace) acts as a technical processor. The site host (GitHub Pages) receives visitors’ IP addresses in its technical logs. Both providers are based in the United States, so data may be processed outside the European Union. {{crmWho}} Your data is neither sold nor shared for commercial purposes.</p><h3>How long</h3><p>Conversations that lead nowhere are deleted after {{retention}}. If we work together, the data needed for the contract and for accounting and legal obligations is kept as long as the law requires.</p><h3>Your rights</h3><p>You can ask for access to your data, its correction or erasure, restriction of processing, or object to it, by writing to <a href=\"mailto:{{email}}\">{{email}}</a>.</p><h3>Complaints</h3><p>You can lodge a complaint with the Belgian Data Protection Authority: Rue de la Presse 35, 1000 Brussels, <a href=\"mailto:contact@apd-gba.be\">contact@apd-gba.be</a>, <a href=\"https://www.autoriteprotectiondonnees.be\" target=\"_blank\" rel=\"noopener\">autoriteprotectiondonnees.be</a>.</p><h3>Cookies and trackers</h3><p>This site uses no advertising cookies and no audience-measurement tool. It loads no font, script or statistics from third-party services.</p>"
+},
+nl:{
+nav_label:"Hoofdnavigatie",n_lang:"Taal",sk:"Naar de inhoud",menu_open:"Menu openen",menu_close:"Menu sluiten",
+m_title:"Vicino AI · Websites & webshops in Edingen, België",
+m_desc:"Webstudio in Edingen (Enghien): websites, webshops en e-mailnieuwsbrieven voor Belgische handelaars en kmo's. Eén aanspreekpunt, geen jargon.",
+n_offers:"Aanbod",n_work:"Projecten",n_process:"Werkwijze",n_about:"Over mij",n_cta:"Maak een afspraak",
+h_k1:"Webstudio · Edingen, België",h_k2:"Vicino = “dichtbij” in het Italiaans",
+h_title:"<em>Dichter</em><span class='l2'>bij uw klanten.</span>",
+h_pre:"Ik maak",h_cyc:["de website van uw salon.","de webshop die 's nachts verkoopt.","de nieuwsbrief die uw klanten terugbrengt."],
+h_lead:"Websites, webshops en nieuwsbrieven voor Belgische handelaars en kmo's. <b>Eén aanspreekpunt</b>, geen jargon, geen copy-pastesjabloon.",
+h_cta1:"Maak een afspraak",h_reass:"Gratis gesprek van 20 minuten · vrijblijvend",r_cta:"Uw zaak kan <em>de volgende zijn.</em>",h_cta2:"Bekijk de projecten",h_m1:"Beschikbaar voor nieuwe projecten",
+badge:"Gemaakt in Edingen · België · ",
+band:["Websites","Webshops","SEO","Nieuwsbrieven","Online reserveren"],
+n_pricing:"Tarieven",t_eyebrow:"Tarieven",t_title:"<em>Duidelijke</em> prijzen, vóór het eerste gesprek.",
+t1_tag:"Eerste 3 klanten",t1_t:"Lancering",t1_p:"Ik begin net, vandaar deze prijs. In ruil: een Google-recensie, een getuigenis en uw toestemming om het project te tonen.",t1_l1:"Website van één pagina, geschikt voor mobiel",t1_l2:"Reservatielink (telefoon, formulier of uw eigen tool)",t1_l3:"Google-bedrijfsprofiel afgestemd op de website",t1_px:"€\u00a0590",t1_pn:"eenmalig",
+t2_tag:"Lokale zaak",t2_t:"Essentieel",t2_p:"De volledige website van uw zaak, op één pagina.",t2_l1:"Eén taal, geoptimaliseerde foto's",t2_l2:"Contactformulier",t2_l3:"Wettelijke vermeldingen inbegrepen",t2_px:"€\u00a0890",t2_pn:"eenmalig",
+t3_tag:"Om verder te gaan",t3_t:"Compleet",t3_p:"Een website met meerdere pagina's om uw volledige aanbod voor te stellen.",t3_l1:"Tot 5 pagina's, in het Frans en het Nederlands",t3_l2:"Menukaart of gedetailleerde prijzen, fotogalerij",t3_l3:"Reservatieaanvraag",t3_px:"vanaf €\u00a01.290",t3_pn:"tot €\u00a01.490, afhankelijk van het project",
+t4_tag:"Na de lancering",t4_t:"Maandelijks onderhoud",t4_p:"Ik houd uw website up-to-date, u houdt de touwtjes in handen.",t4_l1:"Hosting en domeinnaam",t4_l2:"30 min aanpassingen per maand",t4_l3:"Openingsuren, menukaart, vakantie: één bericht volstaat",t4_px:"vanaf €\u00a029",t4_pn:"per maand, tot €\u00a039",
+tb_tag:"Online verkopen",tb_t:"Webshop",tb_p:"Een Shopify-webshop die klaar is om betalingen te ontvangen, voor zaken die producten verkopen.",tb_l1:"Tot 20 producten, betaling met Bancontact en kaart",tb_l2:"Levering of afhaling in de winkel, wettelijke pagina's voor online verkoop",tb_l3:"1 uur uitleg bij de oplevering",tb_px:"€\u00a01.590",tb_pn:"eenmalig · Shopify-abonnement voor uw rekening",
+t_note:"Prijzen in euro. Aanpassingen buiten het pakket: €\u00a045 per uur. Abonnementen op tools van derden (webshop, e-mailing, apps) lopen op uw naam en zijn voor uw rekening. Gratis offerte, vrijblijvend.",
+t_up:"Een grotere webshop, of een <b>Mailchimp-nieuwsbrief</b> om uw klanten terug te winnen (feestdagen, verjaardagen, nieuwigheden)? De prijs hangt af van uw zaak: offerte na een gesprek van 20 minuten.",t_cta:"Offerte aanvragen",
+o_eyebrow:"Wat ik doe",o_title:"Twee <em>manieren</em> om dichter bij uw klant te komen.",
+o1_tag:"Lokale handelaars",o1_t:"Een website die zin geeft om <em>binnen te stappen.</em>",o1_p:"Kapsalons, restaurants, bars, zelfstandigen: een verzorgde etalage, ontworpen voor mobiel en voor Google.",
+o1_l1:"Website op maat, snel en tweetalig",o1_l2:"Online reservatie of afspraakaanvraag",o1_l3:"Google-bedrijfsprofiel en lokale zichtbaarheid geoptimaliseerd",o1_l4:"Beelden en inhoud klaar voor Instagram",
+o2_tag:"Webshop & nieuwsbrief",o2_t:"Online verkopen, zonder <em>uw avonden op te offeren.</em>",o2_p:"Voor kmo's die op het internet verkopen: een webshop die bezoekers omzet in klanten, en marketing die u kunt meten.",
+o2_l1:"Shopify-webshop, kant-en-klaar",o2_l2:"SEO en GEO: beter zichtbaar op Google en in de antwoorden van AI-assistenten",o2_l3:"Advertenties en resultaatgerichte campagnes",o2_l4:"Mailchimp-nieuwsbrief: opvolging voor de feestdagen, verjaardagen en nieuwigheden",
+o_up:"Zodra de website online staat, kan ik ook <b>uw klanten opnieuw aanschrijven per e-mail</b>: een Mailchimp-nieuwsbrief voor de feestdagen, een verjaardag of een nieuwigheid.",o_upcta:"Praten over nieuwsbrieven",
+w_visit:"Bekijk de website<span class='sr'> Flo Hair Artist (nieuw tabblad)</span>",w_eyebrow:"Projecten",w_title:"Echte zaken, <em>vlak bij huis.</em>",
+w_cur1:"Bekijk de website",w_cur2:"Binnenkort online",
+w1_al:"Bekijk de website van Flo Hair Artist (opent in een nieuw tabblad)",w2_al:"Videovoorbeeld van de website van The Ball, in opbouw",
+sr_new:" (nieuw tabblad)",
+g_title:"In <em>de details.</em>",g_eyebrow:"Voorbeeld van de pagina's",g_label:"Galerij met pagina's van Flo Hair Artist en The Ball",
+g_prev:"Vorige",g_next:"Volgende",g_pause:"Pauze",g_play:"Afspelen",g_pause_l:"Het automatisch doorlopen pauzeren",g_play_l:"Het automatisch doorlopen hervatten",
+w1_m:"Kapsalon · 2026",w1_k:"De website van een kapsalon, met een openingsanimatie op maat.",w1_s:"Live voorbeeld",w1_c1:"Website",w1_c2:"Micro-interacties",w1_c3:"Mobile first",
+w2_m:"Bar-restaurant · Edingen",w2_k:"Website en reservatieaanvragen voor een sportbar-restaurant, met 3D.",w2_s:"In opbouw",w2_c1:"Reservatie",w2_c2:"3D",w2_c3:"FR · NL",
+p_eyebrow:"Hoe het werkt",p_title:"Eenvoudig, snel, <em>zonder verrassingen.</em>",
+p1_t:"We praten",p1_p:"Een gratis gesprek om uw zaak, uw klanten en de gewenste veranderingen te begrijpen.",
+p2_t:"Ik toon het u",p2_p:"Een concreet ontwerp vóór ik begin te bouwen, zodat we samen stijl en inhoud goedkeuren.",
+p3_t:"Online gaan",p3_p:"De website wordt gepubliceerd, gekoppeld aan uw domeinnaam en getest op mobiel en op computer.",
+p4_t:"We gaan verder",p4_p:"Aanpassingen, nieuwe inhoud en daarna een nieuwsbrief om klanten terug te winnen, wanneer u er klaar voor bent.",
+fq_title:"Veelgestelde <em>vragen.</em>",
+fq1:"Hoeveel kost het?",fa1:"Mijn tarieven staan hierboven: van €\u00a0590 (lanceringsprijs) tot €\u00a01.490 voor een website en €\u00a01.590 voor een webshop. De definitieve prijs hangt af van uw project en wordt bevestigd in een schriftelijke offerte, gratis en vrijblijvend, vóór er iets begint.",
+fq2:"Hoe lang duurt het voor mijn website online staat?",fa2:"Een website is meestal in 2 tot 4 weken klaar. De termijn hangt vooral af van uw teksten en foto's en wordt bevestigd in de offerte.",
+fq3:"Ik heb al een website. Kunt u die overnemen?",fa3:"Ja. We bekijken eerst wat goed werkt en wat beter opnieuw gemaakt wordt, en ik zeg u dat eerlijk in plaats van alles voor niets opnieuw op te bouwen.",
+fq4:"Van wie zijn de website en de domeinnaam?",fa4:"De domeinnaam wordt op uw naam geregistreerd, zodat de website van u blijft. Met het maandelijks onderhoud worden hosting en domeinnaam voor u beheerd; ik leg u de opties en hun kostprijs uit voor we kiezen.",
+fq5:"Ik ben niet technisch aangelegd.",fa5:"Dat is net de bedoeling: één aanspreekpunt, eenvoudige uitleg en geen jargon.",
+fq6:"Wat omvat het maandelijks onderhoud?",fa6:"Vanaf €\u00a029 per maand (tot €\u00a039, afhankelijk van de website): hosting, de domeinnaam en 30 minuten aanpassingen per maand, bijvoorbeeld uw openingsuren, menukaart of vakantie. Aanpassingen buiten het pakket worden aangerekend aan €\u00a045 per uur.",
+fq7:"Wat omvat de webshop, en wat betaal ik daarnaast?",fa7:"De Shopify-webshop van €\u00a01.590 omvat tot 20 producten, betaling met Bancontact en kaart, levering of afhaling in de winkel, de wettelijke pagina's voor online verkoop en 1 uur uitleg bij de oplevering. Het Shopify-abonnement blijft op uw naam en voor uw rekening: ik geef u het bedrag voor we starten.",
+fq8:"Kunt u mijn nieuwsbrief beheren?",fa8:"Ja, met Mailchimp: ik zet uw nieuwsbrief en uw klantenopvolging op, bijvoorbeeld voor de feestdagen, een verjaardag of een nieuwigheid. Het Mailchimp-abonnement is voor uw rekening en mijn dienst wordt op offerte geprijsd. Uw contacten moeten ermee hebben ingestemd uw e-mails te ontvangen; ik leg u uit hoe u dat aanpakt.",
+a_eyebrow:"Over mij",
+a_text:"Ik ben Nathan, oprichter van Vicino AI in Edingen. Vicino betekent <em>dichtbij</em> in het Italiaans, en dat is precies wat ik verkoop: een website of webshop gemaakt door iemand uit de buurt, die uw klanten kent omdat hij ze elke dag tegenkomt. Opgeleid in e-business aan de EPHEC zet ik die tools in voor de zaken van hier, zonder jargon en zonder tussenpersoon.",
+a_f1:"Gevestigd in Edingen",a_f2:"E-business · EPHEC",a_f3:"Français · English",
+c_title:"Zullen we <em>praten?</em>",c_lead:"Vertel me in enkele regels wat u wilt verbeteren. Ik neem contact met u op voor een gesprek van twintig minuten, vrijblijvend.",
+c_info:"Edingen, België · Français · English{{phoneSep}}",
+f_hp:"Niet invullen",f_name:"Uw naam",f_mail:"Uw e-mailadres",f_tel:"Telefoon (optioneel)",f_type:"Soort project",f_msg:"Uw project in enkele woorden",
+f_o1:"Lokale zaak",f_o2:"Webshop / kmo",f_o3:"Andere",f_send:"Verzenden",
+f_src:"Hoe hebt u mij leren kennen? (optioneel)",f_s0:"—",f_s1:"Zoeken op Google",f_s2:"Mond-tot-mondreclame",f_s3:"Beurs, evenement",f_s4:"Partner, netwerk",f_s5:"Andere",
+b_title:"Boek <em>een gesprek</em>",b_sub:"{{bookSub}}",b_days_al:"Beschikbare dagen",b_slots_al:"Beschikbare tijdstippen",b_change:"Wijzigen",b_confirm:"{{bConfirm}}",
+f_note:"{{formNote}}",
+f_legal:"Door dit bericht te verzenden, gaat u ermee akkoord dat uw gegevens worden gebruikt om uw aanvraag te beantwoorden. <a href=\"#confidentialite\" data-dlg=\"confidentialite\">Privacybeleid</a>.",
+f_after:"Uw e-mailprogramma zou moeten openen. Zo niet, schrijf dan rechtstreeks naar <b>{{email}}</b>.",f_copy:"Adres kopiëren",f_copied:"Adres gekopieerd ✓",
+ft_tag:"Een website die verkoopt, een zaak die draait.",ft_legal:"Wettelijke vermeldingen",ft_priv:"Privacy",lg_close:"Sluiten ✕",
+lg1_t:"Wettelijke vermeldingen",
+lg1_b:"<h3>Uitgever van de website</h3>{{ident}}<h3>Intellectuele eigendom</h3><p>De teksten, het logo en de lay-out van deze website behoren toe aan Vicino AI. De websites die in de sectie Projecten worden getoond, behoren toe aan hun respectieve eigenaars. Elke reproductie zonder schriftelijke toestemming is verboden.</p><h3>Aansprakelijkheid</h3><p>De informatie op deze website is indicatief en kan wijzigen. De website bevat links naar websites van derden, waarvoor Vicino AI niet verantwoordelijk is.</p><h3>Toepasselijk recht</h3><p>Op deze website is het Belgische recht van toepassing. Bij een geschil zijn de Belgische rechtbanken bevoegd, tenzij de wet anders bepaalt.</p>",
+lg2_t:"Privacybeleid",
+lg2_b:"<p>Deze pagina legt uit welke persoonsgegevens via deze website worden verzameld en hoe ze worden gebruikt, in overeenstemming met de Algemene Verordening Gegevensbescherming (AVG).</p><h3>Verwerkingsverantwoordelijke</h3><p>Nathan Moitié (Vicino AI), wiens gegevens vermeld staan in de <a href=\"#mentions\" data-dlg=\"mentions\">wettelijke vermeldingen</a>. Contact: <a href=\"mailto:{{email}}\">{{email}}</a>.</p><h3>Verzamelde gegevens</h3><p>Uitsluitend wat u zelf verstuurt, via het contactformulier of per e-mail: naam, e-mailadres, telefoonnummer (optioneel) en de inhoud van uw bericht{{crmData}}.</p><h3>Waarom en op welke grondslag</h3><p>Om uw aanvraag te beantwoorden en, indien nodig, een offerte op te stellen (precontractuele maatregelen op uw verzoek, art. 6.1.b AVG), en nadien onze zakelijke relatie op te volgen (gerechtvaardigd belang, art. 6.1.f).</p><h3>Wie heeft toegang</h3><p>Alleen de verantwoordelijke van de website. De e-mailaanbieder die uw berichten ontvangt (Google Workspace) treedt op als technisch verwerker. De host van de website (GitHub Pages) ontvangt de IP-adressen van bezoekers in zijn technische logbestanden. Beide aanbieders zijn gevestigd in de Verenigde Staten, waardoor gegevens buiten de Europese Unie kunnen worden verwerkt. {{crmWho}} Uw gegevens worden niet verkocht en niet gedeeld voor commerciële doeleinden.</p><h3>Hoe lang</h3><p>Gesprekken die tot niets leiden, worden na {{retention}} verwijderd. Als we samenwerken, worden de gegevens die nodig zijn voor het contract en voor de boekhoudkundige en wettelijke verplichtingen bewaard zolang de wet dat vereist.</p><h3>Uw rechten</h3><p>U kunt toegang tot uw gegevens vragen, de verbetering of het wissen ervan, de beperking van de verwerking, of u ertegen verzetten, door te schrijven naar <a href=\"mailto:{{email}}\">{{email}}</a>.</p><h3>Klacht</h3><p>U kunt een klacht indienen bij de Gegevensbeschermingsautoriteit: Drukpersstraat 35, 1000 Brussel, <a href=\"mailto:contact@apd-gba.be\">contact@apd-gba.be</a>, <a href=\"https://www.gegevensbeschermingsautoriteit.be\" target=\"_blank\" rel=\"noopener\">gegevensbeschermingsautoriteit.be</a>.</p><h3>Cookies en trackers</h3><p>Deze website gebruikt geen advertentiecookies en geen tool voor bezoekersmeting. Ze laadt geen lettertypen, scripts of statistieken van externe diensten.</p>"
+}
+};
+/*END-DATA*/
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer:fine)').matches;
+const docEl=document.documentElement;
+const STATIC=docEl.hasAttribute('data-static'); /* version en ligne : une page par langue, pas de bascule JS */
+const LANGS=['fr','en','nl'];
+const pickLang=v=>{v=String(v||'').toLowerCase();return LANGS.find(x=>v.startsWith(x))||'fr'};
+let lang=STATIC?pickLang(docEl.lang):pickLang(navigator.language);
+if(!STATIC){try{const s=localStorage.getItem('vl');if(LANGS.includes(s))lang=s}catch(e){}}
+const idle=cb=>('requestIdleCallback' in window)?requestIdleCallback(cb,{timeout:1500}):setTimeout(cb,300);
+
+/* découpe les titres en mots masqués (sans casser les <em>) */
+function splitWords(el){
+  let n=0;
+  (function walk(node){
+    [...node.childNodes].forEach(ch=>{
+      if(ch.nodeType===3){
+        const frag=document.createDocumentFragment();
+        ch.textContent.split(/(\s+)/).forEach(t=>{
+          if(!t)return;
+          if(/^\s+$/.test(t)){frag.appendChild(document.createTextNode(' '));return}
+          const w=document.createElement('span');w.className='w';
+          const i=document.createElement('span');i.className='wi';i.style.setProperty('--d',n++);i.textContent=t;
+          w.appendChild(i);frag.appendChild(w);
+        });
+        ch.replaceWith(frag);
+      }else if(ch.nodeType===1&&!ch.classList.contains('w'))walk(ch);
+    });
+  })(el);
+}
+function wordsToScroll(el){
+  (function walk(node){
+    [...node.childNodes].forEach(ch=>{
+      if(ch.nodeType===3){
+        const frag=document.createDocumentFragment();
+        ch.textContent.split(/(\s+)/).forEach(t=>{
+          if(!t)return;
+          if(/^\s+$/.test(t)){frag.appendChild(document.createTextNode(' '));return}
+          const s=document.createElement('span');s.className='sw';s.textContent=t;frag.appendChild(s);
+        });
+        ch.replaceWith(frag);
+      }else if(ch.nodeType===1&&!ch.classList.contains('sw'))walk(ch);
+    });
+  })(el);
+}
+
+const tio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');tio.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+function observeReveals(){
+  document.querySelectorAll('[data-split]:not(.obs),.fade:not(.obs),.step:not(.obs)').forEach(el=>{el.classList.add('obs');tio.observe(el)});
+}
+
+let cycTimer;
+function startCycle(){
+  const el=document.getElementById('cyc'),list=T[lang].h_cyc;let i=0;
+  clearInterval(cycTimer);el.textContent=list[0];
+  if(reduce)return;
+  cycTimer=setInterval(()=>{
+    const out=el.animate([{transform:'none',opacity:1},{transform:'translateY(-100%)',opacity:0}],{duration:420,easing:'cubic-bezier(.5,0,.8,.3)',fill:'forwards'});
+    out.onfinish=()=>{
+      i=(i+1)%list.length;el.textContent=list[i];
+      el.animate([{transform:'translateY(100%)',opacity:0},{transform:'none',opacity:1}],{duration:560,easing:'cubic-bezier(.22,.8,.2,1)',fill:'forwards'});
+    };
+  },2900);
+}
+
+const V='<svg class="vmark" viewBox="170 140 280 360" aria-hidden="true"><path class="vg" d="M195 163 L300 466 L405 163"/><path class="vo" d="M221 183 L321 476 L422 183"/></svg>';
+function buildBands(){
+  const words=T[lang].band,ul=document.querySelector('.stk');if(!ul)return;
+  ul.innerHTML=words.map((w,i)=>`<li><span class="no">0${i+1}</span>${i%3===2?'<em class="w">'+w+'</em>':'<span class="w">'+w+'</span>'}${V.replace('class="vmark"','class="vmark vm"')}</li>`).join('');
+  if(window.stkUpdate)window.stkUpdate();
+}
+
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+function setMenu(open,back){
+  document.body.classList.toggle('mo',open);
+  burger.setAttribute('aria-expanded',open);
+  burger.setAttribute('aria-label',T[lang][open?'menu_close':'menu_open']);
+  if(open){const a=menu.querySelector('a');if(a)a.focus({preventScroll:true})}
+  else if(back)burger.focus({preventScroll:true});
+}
+burger.addEventListener('click',()=>setMenu(!document.body.classList.contains('mo')));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('mo'))setMenu(false,true)});
+matchMedia('(min-width:961px)').addEventListener('change',e=>{if(e.matches)setMenu(false)});
+
+function apply(){
+  const t=T[lang];
+  docEl.lang=lang;
+  document.title=t.m_title;
+  const md=document.querySelector('meta[name=description]');if(md)md.content=t.m_desc;
+  document.querySelectorAll('[data-i]').forEach(el=>{const v=t[el.dataset.i];if(typeof v==='string')el.innerHTML=fill(v,lang)});
+  document.querySelectorAll('[data-ph]').forEach(el=>{el.placeholder=t[el.dataset.ph]});
+  document.querySelectorAll('[data-al]').forEach(el=>el.setAttribute('aria-label',t[el.dataset.al]));
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+  burger.setAttribute('aria-label',t[document.body.classList.contains('mo')?'menu_close':'menu_open']);
+  document.getElementById('badgeTxt').textContent=t.badge.toUpperCase();
+  document.querySelectorAll('[data-split]').forEach(el=>{splitWords(el);el.classList.remove('obs','in')});
+  wordsToScroll(document.getElementById('about'));
+  buildBands();startCycle();observeReveals();if(window.cfRefresh)window.cfRefresh();
+  document.getElementById('cur').textContent='';
+  requestAnimationFrame(()=>{measureTops();updateAbout();measureBands();document.querySelectorAll('.hero .fade').forEach(e=>{e.classList.add('in');tio.unobserve(e)})});
+}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem('vl',lang)}catch(e){}apply()});
+document.getElementById('y').textContent=new Date().getFullYear();
+
+/* scroll : un seul écouteur, une seule lecture de la mise en page par image */
+const nav=document.getElementById('nav');
+const secs=[...document.querySelectorAll('[data-theme]')];
+const themeColors={dark:'#0c0b0a',paper:'#ece4d6',terra:'#2a1710'};
+let secTops=[],ticking=false;
+function measureTops(){secTops=secs.map(s=>s.getBoundingClientRect().top+scrollY)}
+function pickTheme(){
+  const mid=scrollY+innerHeight*.5;let cur=secs[0];
+  secs.forEach((s,i)=>{if(secTops[i]<=mid)cur=s});
+  document.body.dataset.t=cur.dataset.theme;
+  const m=document.querySelector('meta[name=theme-color]');if(m)m.content=themeColors[cur.dataset.theme];
+}
+function onScroll(){
+  if(ticking)return;ticking=true;
+  requestAnimationFrame(()=>{ticking=false;nav.classList.toggle('solid',scrollY>30);pickTheme();updateAbout()});
+}
+addEventListener('scroll',onScroll,{passive:true});
+addEventListener('resize',()=>{measureTops();onScroll()});
+new ResizeObserver(()=>{measureTops();onScroll()}).observe(document.body);
+
+/* bouton flottant (mobile) : visible hors de l'accueil et du formulaire */
+(function(){
+  const fab=document.getElementById('fab'),hero=document.getElementById('top'),ct=document.getElementById('contact');
+  if(!fab||!hero||!ct)return;
+  let ho=false,ci=false;
+  const set=()=>fab.classList.toggle('show',ho&&!ci&&!document.body.classList.contains('mo'));
+  new IntersectionObserver(e=>{ho=!e[0].isIntersecting;set()}).observe(hero);
+  new IntersectionObserver(e=>{ci=e[0].isIntersecting;set()},{rootMargin:'0px 0px -10% 0px'}).observe(ct);
+  new MutationObserver(set).observe(document.body,{attributes:true,attributeFilter:['class']});
+})();
+
+/* mots : s'emplissent de terracotta, un par un, au fil du scroll */
+function measureBands(){}
+(function(){
+  let vis=false,raf=0;
+  const box=document.querySelector('.bands');
+  function update(){
+    raf=0;
+    const lis=box.querySelectorAll('.stk li'),vh=innerHeight;
+    lis.forEach(li=>{
+      const r=li.getBoundingClientRect();
+      const p=reduce?1:Math.min(1,Math.max(0,(vh*.88-r.top)/(vh*.38)));
+      li.style.setProperty('--p',p.toFixed(3));
+    });
+  }
+  window.stkUpdate=update;
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)update()},{rootMargin:'100px'}).observe(box);
+  addEventListener('scroll',()=>{if(vis&&!raf)raf=requestAnimationFrame(update)},{passive:true});
+  addEventListener('resize',update);
+})();
+
+/* à propos : les mots s'allument au scroll */
+let swEls=[];
+function updateAbout(){
+  const el=document.getElementById('about');if(!el)return;
+  swEls=[...el.querySelectorAll('.sw')];
+  if(reduce){swEls.forEach(s=>s.classList.add('on'));return}
+  const r=el.getBoundingClientRect(),vh=innerHeight;
+  const pr=Math.min(1,Math.max(0,(vh*.82-r.top)/(r.height+vh*.12)));
+  const n=Math.round(pr*swEls.length);
+  swEls.forEach((s,i)=>s.classList.toggle('on',i<n));
+}
+
+/* boutons magnétiques */
+if(!reduce&&fine){
+  document.querySelectorAll('.mag').forEach(b=>{
+    b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();
+      b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.16}px,${(e.clientY-r.top-r.height/2)*.26}px)`});
+    b.addEventListener('pointerleave',()=>b.style.transform='');
+  });
+}
+
+/* curseur à étiquette sur les vidéos : la boucle ne tourne que lorsqu'il est visible */
+(function(){
+  const cur=document.getElementById('cur');
+  if(reduce||!fine)return;
+  let x=-200,y=-200,tx=-200,ty=-200,on=false,raf=0;
+  function loop(){
+    x+=(tx-x)*.2;y+=(ty-y)*.2;cur.style.transform=`translate3d(${x}px,${y}px,0)`;
+    raf=(on||Math.abs(tx-x)+Math.abs(ty-y)>.5)?requestAnimationFrame(loop):0;
+  }
+  addEventListener('pointermove',e=>{tx=e.clientX;ty=e.clientY;if(on&&!raf)raf=requestAnimationFrame(loop)},{passive:true});
+  document.querySelectorAll('[data-cur]').forEach(el=>{
+    el.addEventListener('pointerenter',()=>{cur.textContent=T[lang][el.dataset.cur];cur.classList.add('on');on=true;if(!raf){x=tx;y=ty;raf=requestAnimationFrame(loop)}});
+    el.addEventListener('pointerleave',()=>{cur.classList.remove('on');on=false});
+  });
+})();
+
+/* vidéos des sites : lecture seulement quand elles sont visibles */
+(function(){
+  const vids=document.querySelectorAll('.shot video');
+  if(reduce||!('IntersectionObserver' in window))return;
+  const vio=new IntersectionObserver(es=>es.forEach(e=>{
+    const v=e.target;
+    if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;const pr=v.play();if(pr&&pr.catch)pr.catch(()=>{})}
+    else v.pause();
+  }),{threshold:.3});
+  vids.forEach(v=>vio.observe(v));
+})();
+
+/* logo du hero (affiché seulement si WebGL est indisponible) */
+(function(){
+  const m=document.getElementById('heroMark');
+  if(!m||reduce||!fine)return;
+  const g1=m.querySelector('.g1'),g2=m.querySelector('.g2'),hero=document.getElementById('top');
+  hero.addEventListener('pointermove',e=>{
+    const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    g1.style.transform=`translate(${-x*40}px,${-y*24}px)`;g2.style.transform=`translate(${x*26}px,${y*16}px)`;
+  });
+  hero.addEventListener('pointerleave',()=>{g1.style.transform='';g2.style.transform=''});
+})();
+
+/* formulaire + réservation d'appel : CRM (Supabase) si configuré, sinon messagerie */
+(function(){
+  const form=document.getElementById('f'),stat=document.getElementById('fstat'),btn=form.querySelector('[type=submit]');
+  const book=document.getElementById('book'),bDays=document.getElementById('bDays'),bSlots=document.getElementById('bSlots'),bHint=document.getElementById('bHint');
+  const recap=document.getElementById('fRecap'),recapT=document.getElementById('fRecapT');
+  const crmOn=!!(CRM.url&&CRM.anonKey),sheetOn=!crmOn&&!!SHEET.url,TZ='Europe/Brussels';
+  const M={
+    fr:{busy:'Envoi en cours…',booking:'Réservation en cours…',ok:'Merci ! Votre message est bien arrivé. Je vous recontacte rapidement.',
+        booked:(d,h)=>'C’est réservé ! Rendez-vous le '+d+' à '+h+'. Vous allez recevoir un e-mail de confirmation.',
+        requested:(d,h)=>'Demande envoyée pour le '+d+' à '+h+'. Je vous confirme le rendez-vous par e-mail très vite.',
+        invalid:'Vérifiez votre nom, votre e-mail et votre message, puis réessayez.',needTel:'Indiquez votre téléphone pour que je puisse vous appeler.',
+        taken:'Ce créneau vient d’être pris : choisissez-en un autre.',
+        limit:'Vous avez déjà envoyé plusieurs messages. Réessayez dans une heure ou écrivez directement à ',
+        err:'L’envoi n’a pas abouti. Votre messagerie s’ouvre avec le message prêt.',
+        recap:(n,d,h)=>'Appel de '+n+' minutes le <b>'+d+' à '+h+'</b>'+(crmOn?'':' · à confirmer par e-mail'),pick:'Choisissez un jour puis une heure (heure de Belgique).',none:'Aucun créneau libre pour le moment : utilisez le formulaire.',slot:'Créneau souhaité : '},
+    en:{busy:'Sending…',booking:'Booking…',ok:'Thank you! Your message has arrived. I’ll get back to you shortly.',
+        booked:(d,h)=>'Booked! See you on '+d+' at '+h+'. You will receive a confirmation email.',
+        requested:(d,h)=>'Request sent for '+d+' at '+h+'. I’ll confirm the appointment by email very soon.',
+        invalid:'Please check your name, email and message, then try again.',needTel:'Please give your phone number so I can call you.',
+        taken:'That slot has just been taken: please pick another one.',
+        limit:'You’ve already sent several messages. Try again in an hour or write directly to ',
+        err:'Sending failed. Your email app is opening with the message ready.',
+        recap:(n,d,h)=>n+'-minute call on <b>'+d+' at '+h+'</b>'+(crmOn?'':' · to be confirmed by email'),pick:'Pick a day, then a time (Belgian time).',none:'No free slot at the moment: please use the form.',slot:'Preferred slot: '},
+    nl:{busy:'Bezig met verzenden…',booking:'Reservatie bezig…',ok:'Bedankt! Uw bericht is aangekomen. Ik neem snel contact met u op.',
+        booked:(d,h)=>'Gereserveerd! Tot dan op '+d+' om '+h+'. U ontvangt een bevestiging per e-mail.',
+        requested:(d,h)=>'Aanvraag verstuurd voor '+d+' om '+h+'. Ik bevestig de afspraak zeer snel per e-mail.',
+        invalid:'Controleer uw naam, e-mailadres en bericht en probeer het opnieuw.',needTel:'Geef uw telefoonnummer op zodat ik u kan bellen.',
+        taken:'Dit tijdstip is net bezet: kies een ander.',
+        limit:'U hebt al meerdere berichten verstuurd. Probeer het over een uur opnieuw of schrijf rechtstreeks naar ',
+        err:'Het verzenden is mislukt. Uw e-mailprogramma opent met het bericht klaar.',
+        recap:(n,d,h)=>'Gesprek van '+n+' minuten op <b>'+d+' om '+h+'</b>'+(crmOn?'':' · te bevestigen per e-mail'),pick:'Kies een dag en daarna een uur (Belgische tijd).',none:'Momenteel geen vrij tijdstip: gebruik het formulier.',slot:'Gewenst tijdstip: '}
+  };
+  const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  async function rpc(fn,body){
+    const k=CRM.anonKey,h={'Content-Type':'application/json',apikey:k};
+    if(k.startsWith('eyJ'))h.Authorization='Bearer '+k; /* ancienne clé « anon » (JWT) */
+    const r=await fetch(CRM.url.replace(/\/+$/,'')+'/rest/v1/rpc/'+fn,{method:'POST',headers:h,body:JSON.stringify(body||{})});
+    const t=await r.text();if(!r.ok)throw new Error(t);return t?JSON.parse(t):null;
+  }
+  /* heures de Bruxelles -> ISO (gère l'heure d'été) */
+  function off(ms){const p=new Date(ms).toLocaleString('en-US',{timeZone:TZ,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).match(/(\d+)\/(\d+)\/(\d+),\s(\d+):(\d+)/);
+    return (Date.UTC(+p[3],+p[1]-1,+p[2],+p[4]%24,+p[5])-ms)/6e4}
+  function iso(d,hm){const [y,m,j]=d.split('-').map(Number),[hh,mi]=hm.split(':').map(Number);let t=Date.UTC(y,m-1,j,hh,mi);t-=off(t)*6e4;t=Date.UTC(y,m-1,j,hh,mi)-off(t)*6e4;return new Date(t).toISOString()}
+  const addD=(d,n)=>{const x=new Date(d+'T12:00:00Z');x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)};
+  const mins=s=>{const [a,b]=s.split(':').map(Number);return a*60+b};
+  const hmOf=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+  const loc=()=>pt(lang,'fr-BE','en-GB','nl-BE');
+  const fmtJour=d=>new Date(d+'T12:00:00Z').toLocaleDateString(loc(),{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});
+
+  let dispo=null,occ=[],days=[],dSel=null,sel=null; /* sel = {s:ISO, h:'09:20', d:'YYYY-MM-DD'} */
+
+  function computeDays(){
+    days=[];if(!dispo)return;
+    const lim=Date.now()+(crmOn?2:CAL.delai)*36e5;let d=new Date().toLocaleDateString('en-CA',{timeZone:TZ});
+    for(let n=0;days.length<12&&n<45;n++,d=addD(d,1)){
+      const w=new Date(d+'T12:00:00Z').getUTCDay()||7;if(!dispo.jours.includes(w))continue;
+      const slots=[];
+      for(let m=mins(dispo.debut);m+dispo.duree<=mins(dispo.fin);m+=dispo.duree){
+        const s=iso(d,hmOf(m)),e=new Date(+new Date(s)+dispo.duree*6e4).toISOString();
+        if(+new Date(s)<lim||occ.some(o=>new Date(o.debut).toISOString()<e&&new Date(o.fin).toISOString()>s))continue;
+        slots.push({h:hmOf(m),s});
+      }
+      if(slots.length)days.push({d,slots});
+    }
+    if(!days.find(x=>x.d===dSel))dSel=days[0]&&days[0].d;
+    if(sel&&!days.some(x=>x.slots.some(y=>y.s===sel.s)))sel=null;
+  }
+  function draw(){
+    if(!dispo)return;
+    const m=M[lang],j=days.find(x=>x.d===dSel);
+    bDays.innerHTML=days.map(x=>{const t=new Date(x.d+'T12:00:00Z');
+      return '<button type="button" data-d="'+x.d+'" aria-pressed="'+(x.d===dSel)+'"><small>'+t.toLocaleDateString(loc(),{weekday:'short',timeZone:'UTC'})+'</small><b>'+t.getUTCDate()+'</b><small>'+t.toLocaleDateString(loc(),{month:'short',timeZone:'UTC'})+'</small></button>'}).join('');
+    bSlots.innerHTML=(j?j.slots:[]).map(x=>'<button type="button" data-s="'+x.s+'" data-h="'+x.h+'" aria-pressed="'+(!!sel&&sel.s===x.s)+'">'+x.h+'</button>').join('');
+    bHint.textContent=days.length?m.pick:m.none;
+    book.hidden=false;paintForm();
+  }
+  function paintForm(){
+    const m=M[lang],span=btn.firstElementChild;
+    if(sel){recapT.innerHTML=m.recap(dispo.duree,esc(fmtJour(sel.d)),esc(sel.h));recap.hidden=false}else recap.hidden=true;
+    span.dataset.i=sel?'b_confirm':'f_send';span.innerHTML=fill(T[lang][span.dataset.i],lang);
+    form.m.required=!sel;form.p.required=!!sel;
+  }
+  bDays.addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;dSel=b.dataset.d;sel=null;draw()});
+  bSlots.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sel={s:b.dataset.s,h:b.dataset.h,d:dSel};draw();form.n.focus({preventScroll:false})});
+  document.getElementById('fRecapX').addEventListener('click',()=>{sel=null;draw()});
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setTimeout(()=>{draw();paintForm()},0)));
+
+  let loaded=false;
+  async function load(){
+    try{
+      const r=await Promise.all([rpc('disponibilites'),rpc('creneaux_occupes',{p_from:new Date().toISOString(),p_to:new Date(Date.now()+45*864e5).toISOString()})]);
+      dispo=r[0];occ=r[1]||[];computeDays();
+      if(!days.length){book.hidden=true;return} /* aucun créneau : seul le formulaire reste */
+      draw();
+    }catch(err){book.hidden=true}
+  }
+  async function loadSheet(){ /* créneaux déjà demandés (Apps Script) */
+    try{
+      const r=await (await fetch(SHEET.url+(SHEET.url.includes('?')?'&':'?')+'a=creneaux')).json();
+      occ=(r.occupes||[]).map(x=>({debut:x,fin:new Date(+new Date(x)+CAL.duree*6e4).toISOString()}));
+    }catch(err){}
+    computeDays();if(days.length)draw();else book.hidden=true;
+  }
+  const reload=()=>crmOn?load():loadSheet();
+  if(!crmOn){ /* sans CRM : créneaux calculés sur place */
+    dispo=CAL;computeDays();if(days.length)draw();
+  }
+  if(crmOn||sheetOn){ /* chargé seulement quand le visiteur approche du formulaire (aucune requête avant) */
+    const go=()=>{if(loaded)return;loaded=true;reload()};
+    if('IntersectionObserver' in window){const io=new IntersectionObserver(en=>{if(en.some(x=>x.isIntersecting)){io.disconnect();go()}},{rootMargin:'600px 0px'});io.observe(document.getElementById('contact'))}
+    else go();
+  }
+
+  function legacyCopy(txt){const a=document.createElement('textarea');a.value=txt;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+  function viaMail(f){
+    const c=CONTACT_INFO,m=M[lang];
+    const sub=encodeURIComponent(sel?pt(lang,'Vicino AI — Demande d’appel, ','Vicino AI — Call request, ','Vicino AI — Gespreksaanvraag, ')+fmtJour(sel.d)+' '+sel.h:'Vicino AI — '+f.t.selectedOptions[0].textContent);
+    const lines=[f.m.value,'','— '+f.n.value+' ('+f.e.value+')'];
+    if(f.p.value.trim())lines.push('Tél. / Phone : '+f.p.value.trim());
+    if(sel)lines.push(m.slot+fmtJour(sel.d)+' '+sel.h);
+    const body=encodeURIComponent(lines.join('\n'));
+    stat.innerHTML='<span>'+fill(T[lang].f_after,lang)+'</span> <button type="button" class="copy mono" id="copyMail">'+T[lang].f_copy+'</button>';
+    location.href='mailto:'+c.email+'?subject='+sub+'&body='+body;
+  }
+  async function viaCrm(f){
+    const typeLabel=f.t.selectedOptions[0].textContent,src=(f.s&&f.s.value)||null;
+    try{
+      if(sel){
+        await rpc('reserver_appel',{p_nom:f.n.value,p_email:f.e.value,p_telephone:f.p.value,p_debut:sel.s,
+          p_message:('['+typeLabel+'] '+f.m.value).trim().slice(0,1000),p_langue:lang,p_source:src});
+        return 'booked';
+      }
+      await rpc('submit_contact',{p_nom:f.n.value,p_email:f.e.value,p_telephone:f.p.value,p_type:f.t.value,p_message:f.m.value,
+        p_langue:lang,p_piege:f.website?f.website.value:'',p_source:src});
+      return 'ok';
+    }catch(err){
+      const t=String(err.message);
+      if(t.includes('creneau_pris'))return 'taken';
+      if(t.includes('trop_de'))return 'limit';
+      if(t.includes('email_invalide')||t.includes('champs_manquants'))return 'invalid';
+      throw err;
+    }
+  }
+  async function viaSheet(f){
+    const r=await fetch(SHEET.url,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({
+      nom:f.n.value,email:f.e.value,tel:f.p.value,type:f.t.value,typeLabel:f.t.selectedOptions[0].textContent,message:f.m.value,
+      source:(f.s&&f.s.value)||'',langue:lang,website:f.website?f.website.value:'',creneau:sel?sel.s:''})});
+    const j=await r.json();
+    if(j&&j.ok)return sel?'requested':'ok';
+    if(j&&j.error==='taken')return 'taken';
+    if(j&&j.error==='limit')return 'limit';
+    if(j&&j.error==='invalid')return 'invalid';
+    throw new Error(j&&j.error||'err');
+  }
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();const f=e.target,m=M[lang];
+    if(f.website&&f.website.value)return; /* champ piège rempli : robot */
+    if(!crmOn&&!sheetOn){viaMail(f);return}
+    if(sel&&!f.p.value.trim()){stat.textContent=m.needTel;f.p.focus();return}
+    btn.disabled=true;stat.textContent=sel?m.booking:m.busy;
+    try{
+      const was=sel,res=crmOn?await viaCrm(f):await viaSheet(f);
+      if(res==='ok'){stat.textContent=m.ok;f.reset()}
+      else if(res==='booked'){stat.textContent=m.booked(fmtJour(was.d),was.h);f.reset();sel=null;occ=occ.concat([{debut:was.s,fin:new Date(+new Date(was.s)+dispo.duree*6e4).toISOString()}]);computeDays();if(days.length)draw();else book.hidden=true}
+      else if(res==='requested'){stat.textContent=m.requested(fmtJour(was.d),was.h);f.reset();sel=null;occ=occ.concat([{debut:was.s,fin:new Date(+new Date(was.s)+CAL.duree*6e4).toISOString()}]);computeDays();if(days.length)draw();else book.hidden=true}
+      else if(res==='taken'){stat.textContent=m.taken;sel=null;await reload()}
+      else if(res==='limit'){stat.innerHTML='<span>'+m.limit+'<a href="mailto:'+CONTACT_INFO.email+'">'+CONTACT_INFO.email+'</a>.</span>'}
+      else stat.textContent=m.invalid;
+    }catch(err){stat.textContent=m.err;const f2=f;setTimeout(()=>viaMail(f2),1400)}
+    finally{btn.disabled=false}
+  });
+  stat.addEventListener('click',e=>{
+    const b=e.target.closest('#copyMail');if(!b)return;
+    const done=()=>{b.textContent=T[lang].f_copied};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(CONTACT_INFO.email).then(done,()=>{if(legacyCopy(CONTACT_INFO.email))done()});
+    else if(legacyCopy(CONTACT_INFO.email))done();
+  });
+})();
+
+/* mentions légales et confidentialité : fenêtres natives <dialog>, ouvertes aussi par #mentions / #confidentialite */
+(function(){
+  const ids=['mentions','confidentialite'];
+  function open(id){
+    const d=document.getElementById(id);if(!d||d.open)return;
+    ids.forEach(o=>{const x=document.getElementById(o);if(x&&x.open)x.close()});
+    if(typeof d.showModal==='function')d.showModal();else d.setAttribute('open','');
+    history.replaceState(null,'','#'+id);
+  }
+  document.addEventListener('click',e=>{const a=e.target.closest('[data-dlg]');if(a){e.preventDefault();setMenu(false);open(a.dataset.dlg)}});
+  ids.forEach(id=>{
+    const d=document.getElementById(id);
+    d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-close]'))d.close()});
+    d.addEventListener('close',()=>{if(ids.includes(location.hash.slice(1)))history.replaceState(null,'',location.pathname+location.search)});
+  });
+  const fromHash=()=>{const h=location.hash.slice(1);if(ids.includes(h))open(h)};
+  addEventListener('hashchange',fromHash);fromHash();
+})();
+
+/* galerie coverflow : une image active au centre, des tranches autour, boucle infinie */
+(function(){
+  const root=document.getElementById('cf');if(!root)return;
+  const stage=document.getElementById('cfStage'),capEl=document.getElementById('cfCap'),pp=document.getElementById('cfPP');
+  const SL=[
+    {src:'/img/g1.jpg',p:'Flo Hair Artist',fr:'Accueil',en:'Home',nl:'Startpagina'},
+    {src:'/img/g2.jpg',p:'The Ball',fr:'Accueil',en:'Home',nl:'Startpagina'},
+    {src:'/img/g3.jpg',p:'Flo Hair Artist',fr:'La carte',en:'The menu',nl:'De menukaart'},
+    {src:'/img/g4.jpg',p:'The Ball',fr:'Le Spritz',en:'The Spritz',nl:'De Spritz'},
+    {src:'/img/g5.jpg',p:'Flo Hair Artist',fr:'La galerie',en:'The gallery',nl:'De galerij'},
+    {src:'/img/g6.jpg',p:'The Ball',fr:'La carte',en:'The menu',nl:'De menukaart'},
+    {src:'/img/g7.jpg',p:'Flo Hair Artist',fr:'Les avis',en:'Reviews',nl:'De recensies'},
+    {src:'/img/g8.jpg',p:'The Ball',fr:'Le burger en 3D',en:'The 3D burger',nl:'De 3D-burger'}
+  ];
+  const count=SL.length,R=Math.max(1,Math.min(6,Math.floor(count/2)-1));
+  const MOVE=.45,DWELL=2.55,HOLD=4; /* 3 s par image : 2,55 s d'arrêt + 0,45 s de glissement ; pause de 4 s après une action manuelle */
+  const reduceM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let paused=reduceM; /* avec « réduire les animations », la galerie démarre à l'arrêt */
+  const cards=SL.map((s,i)=>{
+    const el=document.createElement('div');el.className='cf-card';
+    const inn=document.createElement('div');inn.className='cf-in';
+    const img=document.createElement('img');img.src=s.src;img.width=900;img.height=563;img.loading=i<4?'eager':'lazy';img.decoding='async';img.draggable=false;img.alt='';
+    const dim=document.createElement('div');dim.className='cf-dim';
+    inn.append(img,dim);el.append(inn);stage.append(el);
+    el.addEventListener('click',()=>{if(moved)return;goTo(i)});
+    return {el,inn,dim,img};
+  });
+  let pos=0,target=0,raf=null,lastT=null,dwellAcc=0,holdAcc=0,vis=false,moved=false,shown=-1,sz;
+  const relOf=(i,p)=>{let r=(((i-p)%count)+count)%count;if(r>count/2)r-=count;return r};
+  const xFor=(rel)=>{const ar=Math.abs(rel),c1=sz.aw/2+sz.gap+sz.rw/2,pitch=sz.rw+sz.gap;
+    const mag=ar<=1?ar*c1:c1+(ar-1)*pitch;return(rel<0?-1:1)*mag};
+  function measure(){
+    const W=root.clientWidth,aw=Math.min(600,W*.62);
+    sz={aw,ah:aw*2/3,rw:aw/3,rh:aw/3*1.35,gap:30*aw/600};
+    root.style.height=Math.round(sz.ah+56)+'px';render();
+  }
+  function render(){
+    if(!sz)return;
+    cards.forEach((c,i)=>{
+      const rel=relOf(i,pos),ar=Math.abs(rel),a=Math.min(ar,1);
+      const w=sz.aw+(sz.rw-sz.aw)*a,h=sz.ah+(sz.rh-sz.ah)*a;
+      c.el.style.transform=`translate3d(${xFor(rel).toFixed(1)}px,0,0)`;
+      c.el.style.opacity=ar<=R?1:ar>=R+1?0:1-(ar-R);
+      c.el.style.zIndex=Math.round(1000-ar*100);
+      c.inn.style.width=w.toFixed(1)+'px';c.inn.style.height=h.toFixed(1)+'px';
+      c.dim.style.opacity=(a*.5).toFixed(3);
+      c.el.style.pointerEvents=ar>R?'none':'auto';
+    });
+    const idx=(((Math.round(pos))%count)+count)%count;
+    if(idx!==shown){shown=idx;caption()}
+  }
+  function caption(){
+    const l=pickLang(docEl.lang),t=T[l],s=SL[shown<0?0:shown];
+    capEl.innerHTML=`<b>${s.p}</b><span>${s[l]}</span><span>${String(shown+1).padStart(2,'0')} / ${String(count).padStart(2,'0')}</span>`;
+    cards.forEach((c,i)=>c.img.alt=SL[i].p+' — '+SL[i][l]);
+    root.querySelector('.prev').setAttribute('aria-label',t.g_prev);root.querySelector('.next').setAttribute('aria-label',t.g_next);
+  }
+  /* pause / lecture : obligatoire pour une animation automatique de plus de 5 s (WCAG 2.2.2) */
+  function sync(){
+    const t=T[pickLang(docEl.lang)];
+    pp.dataset.state=paused?'paused':'playing';
+    pp.setAttribute('aria-label',paused?t.g_play_l:t.g_pause_l);
+    pp.querySelector('span').textContent=paused?t.g_play:t.g_pause;
+    capEl.setAttribute('aria-live',paused?'polite':'off');
+  }
+  window.cfRefresh=()=>{if(shown>=0)caption();sync()};
+  pp.addEventListener('click',()=>{paused=!paused;dwellAcc=0;sync();if(!paused)start()});
+  const kbd=()=>{try{return root.matches(':focus-visible')||!!root.querySelector(':focus-visible')}catch(e){return false}};
+  function tick(t){
+    raf=requestAnimationFrame(tick);
+    const last=lastT==null?t:lastT,dt=Math.min((t-last)/1000,1/30);lastT=t;
+    const diff=target-pos,step=dt/MOVE;
+    if(reduceM||Math.abs(diff)<=step){
+      if(diff!==0){pos=target;render()}
+      if(holdAcc>0)holdAcc-=dt;
+      else if(!paused&&!kbd()){dwellAcc+=dt;if(dwellAcc>=DWELL){dwellAcc=0;target+=1}}
+    }else{pos+=Math.sign(diff)*step;render()}
+  }
+  function start(){if(raf==null){lastT=null;raf=requestAnimationFrame(tick)}}
+  function stop(){if(raf!=null){cancelAnimationFrame(raf);raf=null}}
+  const next=()=>{target+=1;dwellAcc=0;holdAcc=HOLD;start()},prev=()=>{target-=1;dwellAcc=0;holdAcc=HOLD;start()};
+  function goTo(i){let d=((i-target)%count+count)%count;if(d>count/2)d-=count;target+=d;dwellAcc=0;holdAcc=HOLD;start()}
+  root.querySelector('.next').addEventListener('click',e=>{e.stopPropagation();next()});
+  root.querySelector('.prev').addEventListener('click',e=>{e.stopPropagation();prev()});
+  root.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();prev()}else if(e.key==='ArrowRight'){e.preventDefault();next()}});
+  /* glisser / balayer */
+  let sx=null;
+  root.addEventListener('pointerdown',e=>{sx=e.clientX;moved=false});
+  addEventListener('pointerup',e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40){moved=true;dx<0?next():prev();setTimeout(()=>moved=false,50)}});
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;vis?start():stop()},{threshold:.2}).observe(root);
+  new ResizeObserver(measure).observe(root);
+  measure();sync();
+})();
+
+/* Fond 3D : champ de points en vagues (WebGL), le curseur creuse le relief */
+function startWave(){
+  const canvas=document.getElementById('wave'),host=document.getElementById('top');
+  if(!canvas)return;
+  const fail=()=>{canvas.remove();host.classList.add('no-wave')};
+  const gl=canvas.getContext('webgl',{alpha:true,antialias:false,premultipliedAlpha:true,depth:false});
+  if(!gl){fail();return}
+  const LOW=matchMedia('(max-width:700px)').matches||(navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=4;
+  const FIELD_W=3600,FIELD_D=7000,CAM_Z0=700,FOV=60,DPR_CAP=LOW?1.25:1.5,TAU=Math.PI*2,CAM_Y_FULL=550,CAM_REF_AREA=1200*800,CURSOR_FOLLOW=7;
+  const CFG={density:LOW?85:145,dotSize:2,scatter:108,cameraHeight:50,
+    waveHeight:200,waveLength:2070,waveSpeed:250,tilt:12,roll:0,cursorLift:45,cursorRadius:25,
+    colors:['#d4693f','#e8a07a','#efe8dc']};
+  const flowSpeed=CFG.waveSpeed*260/160,hoverGlow=Math.min(400,Math.abs(CFG.cursorLift)*100/45);
+  const VERT=`
+precision highp float;
+attribute vec2 aGrid;attribute vec2 aSeed;
+uniform vec2 uRes;uniform float uFocal;uniform float uTime;uniform float uAmp;uniform float uScatter;uniform float uFreq;
+uniform vec2 uDir;uniform float uFlow;uniform float uDepth;uniform float uCamY;uniform float uCamZ;uniform float uPitch;uniform float uRoll;
+uniform float uDot;uniform float uColorCount;uniform vec2 uJit;uniform vec3 uColors[8];uniform vec3 uCursor;uniform float uCurR;uniform float uCurS;uniform float uHover;
+varying vec3 vCol;varying float vA;varying float vHot;
+vec3 pickColor(float sel){float idx=floor(sel*uColorCount);vec3 c=uColors[0];
+  for(int i=1;i<8;i++){if(float(i)>=uColorCount)break;if(float(i)==idx)c=uColors[i];}return c;}
+float surf(vec2 q){return sin(q.x)*0.55+sin(q.x*0.55+q.y*1.15)*0.30+sin(q.y*0.75)*0.22;}
+void main(){
+  vec2 w=aGrid+(aSeed-0.5)*uJit;
+  w.y=uCamZ+mod(w.y-uFlow-uCamZ,uDepth);
+  float h3=fract(sin(dot(aSeed,vec2(91.37,47.13)))*12345.678);
+  float h=surf(w*uFreq-uDir*uTime)*uAmp+(h3-0.5)*uScatter;
+  float cd=length(w-uCursor.xy);
+  float g=exp(-(cd*cd)/(uCurR*uCurR))*uCursor.z;
+  h+=g*uCurS;
+  float g2=g*g;g2=g2*g2;g2=g2*g2;
+  vec3 p=vec3(w.x,h-uCamY,w.y-uCamZ);
+  float c=cos(uPitch);float s=sin(uPitch);
+  float ry=p.y*c+p.z*s;float rz=-p.y*s+p.z*c;
+  if(rz<40.0){gl_Position=vec4(2.0,2.0,0.0,1.0);gl_PointSize=0.0;vCol=uColors[0];vA=0.0;vHot=0.0;return;}
+  float cr=cos(uRoll);float sr=sin(uRoll);
+  float rx=p.x*cr-ry*sr;float ryr=p.x*sr+ry*cr;
+  float sx=rx*uFocal/rz;float sy=ryr*uFocal/rz;
+  gl_Position=vec4(sx/(uRes.x*0.5),sy/(uRes.y*0.5),0.0,1.0);
+  float rad=max(uDot*uFocal/rz,0.55);
+  gl_PointSize=clamp(rad*2.0*(1.0+g2*uHover*0.20),1.0,220.0);
+  float bri=0.28+h3*0.72;
+  vec2 bq=w*vec2(0.0040,0.0032)-uDir*uTime*0.30;
+  float band=sin(bq.x)+sin(bq.y);
+  float sel=fract((band+2.0)*0.25+(aSeed.y-0.5)*0.55);
+  vCol=pickColor(sel);
+  float lum=dot(vCol,vec3(0.299,0.587,0.114));
+  vHot=(0.25+0.75*lum)*bri*bri*0.7+g2*uHover*0.55;
+  float fog=(1.0-smoothstep(2800.0,6400.0,rz))*smoothstep(70.0,240.0,rz);
+  vA=bri*fog*(1.0+g2*uHover*0.55);
+}`;
+  const FRAG=`
+precision highp float;
+varying vec3 vCol;varying float vA;varying float vHot;
+void main(){
+  float d=length(gl_PointCoord-0.5)*2.0;
+  if(d>1.0)discard;
+  float a=(1.0-smoothstep(0.90,1.0,d))*vA;
+  vec3 col=vCol+vec3(1.0)*pow(1.0-d,10.0)*vHot*0.9;
+  gl_FragColor=vec4(col*a,a);
+}`;
+  function compile(type,src){const sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);
+    if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))console.warn('wave shader:',gl.getShaderInfoLog(sh));return sh}
+  const prog=gl.createProgram();
+  gl.attachShader(prog,compile(gl.VERTEX_SHADER,VERT));gl.attachShader(prog,compile(gl.FRAGMENT_SHADER,FRAG));
+  gl.linkProgram(prog);
+  if(!gl.getProgramParameter(prog,gl.LINK_STATUS)){console.warn('wave link:',gl.getProgramInfoLog(prog));fail();return}
+  gl.useProgram(prog);
+  const aGrid=gl.getAttribLocation(prog,'aGrid'),aSeed=gl.getAttribLocation(prog,'aSeed');
+  const U=n=>gl.getUniformLocation(prog,n);
+  const u={res:U('uRes'),focal:U('uFocal'),time:U('uTime'),amp:U('uAmp'),scatter:U('uScatter'),freq:U('uFreq'),dir:U('uDir'),flow:U('uFlow'),depth:U('uDepth'),
+    camY:U('uCamY'),camZ:U('uCamZ'),pitch:U('uPitch'),roll:U('uRoll'),dot:U('uDot'),colorCount:U('uColorCount'),jit:U('uJit'),colors:U('uColors[0]'),
+    cursor:U('uCursor'),curR:U('uCurR'),curS:U('uCurS'),hover:U('uHover')};
+  function hex(h){h=h.replace('#','');return[parseInt(h.slice(0,2),16)/255,parseInt(h.slice(2,4),16)/255,parseInt(h.slice(4,6),16)/255]}
+  const palBuf=new Float32Array(8*3);CFG.colors.forEach((c,i)=>palBuf.set(hex(c),i*3));
+  function mulberry32(a){return function(){a|=0;a=(a+0x6d2b79f5)|0;let t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296}}
+  const gridBuf=gl.createBuffer(),seedBuf=gl.createBuffer();
+  const cols=Math.max(8,Math.round(CFG.density)),rows=Math.max(8,Math.round(CFG.density*2)),count=cols*rows;
+  const spacingX=FIELD_W/(cols-1),spacingZ=FIELD_D/(rows-1);
+  (function(){
+    const grid=new Float32Array(count*2),seed=new Float32Array(count*2),rnd=mulberry32(0x5eed);let i=0;
+    for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+      grid[i*2]=-FIELD_W/2+(c+.5)*spacingX;grid[i*2+1]=r*spacingZ;seed[i*2]=rnd();seed[i*2+1]=rnd();i++}
+    gl.bindBuffer(gl.ARRAY_BUFFER,gridBuf);gl.bufferData(gl.ARRAY_BUFFER,grid,gl.STATIC_DRAW);
+    gl.bindBuffer(gl.ARRAY_BUFFER,seedBuf);gl.bufferData(gl.ARRAY_BUFFER,seed,gl.STATIC_DRAW);
+  })();
+  gl.disable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);
+
+  let cssW=0,cssH=0,dpr=1,areaScale=1;
+  function resize(){
+    dpr=Math.min(devicePixelRatio||1,DPR_CAP);cssW=canvas.clientWidth;cssH=canvas.clientHeight;
+    areaScale=cssW>0&&cssH>0?Math.min(2.5,Math.max(.5,Math.sqrt(cssW*cssH/CAM_REF_AREA))):1;
+    const w=Math.max(1,Math.round(cssW*dpr)),h=Math.max(1,Math.round(cssH*dpr));
+    if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
+    gl.viewport(0,0,w,h);
+    if(reduceW)draw(0);
+  }
+  const reduceW=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* pointeur : creuse le relief sous le curseur, le clic double la vitesse */
+  const P={x:0,y:0,sx:0,sy:0,hover:0,hoverT:0,press:0,pressT:0};
+  host.addEventListener('pointermove',e=>{const r=canvas.getBoundingClientRect();P.x=e.clientX-r.left;P.y=e.clientY-r.top;P.hoverT=1});
+  host.addEventListener('pointerleave',()=>{P.hoverT=0;P.pressT=0});
+  host.addEventListener('pointerdown',()=>{P.pressT=1});
+  addEventListener('pointerup',()=>{P.pressT=0});
+
+  let phase=reduceW?3:0,flow=0,hitX=0,hitZ=-1e6,last=performance.now(),vis=true;
+  function groundHit(mx,my,wDev,hDev,focal,pitch,roll,camY,camZ){
+    const px=mx*dpr-wDev/2,py=-(my*dpr-hDev/2),cr=Math.cos(roll),sr=Math.sin(roll);
+    const sx=px*cr+py*sr,sy=-px*sr+py*cr,dx=sx/focal,dy=sy/focal,c=Math.cos(pitch),s=Math.sin(pitch);
+    const wy=dy*c-s,wz=dy*s+c;if(wy>-1e-4)return null;const t=-camY/wy;return{x:dx*t,z:camZ+wz*t}}
+  function draw(dt){
+    if(cssW<=0||cssH<=0){cssW=canvas.clientWidth;cssH=canvas.clientHeight;if(cssW<=0||cssH<=0)return}
+    const k1=1-Math.exp(-dt*6);P.hover+=(P.hoverT-P.hover)*k1;P.press+=(P.pressT-P.press)*k1;
+    if(P.hover<.002){P.sx=P.x;P.sy=P.y}else{const k=1-Math.exp(-dt*CURSOR_FOLLOW);P.sx+=(P.x-P.sx)*k;P.sy+=(P.y-P.sy)*k}
+    const speedMul=1+P.press;
+    phase+=dt*(CFG.waveSpeed/100)*speedMul;flow=(flow+dt*flowSpeed*speedMul)%FIELD_D;
+    const pitch=CFG.tilt*Math.PI/180,roll=-CFG.roll*Math.PI/180;
+    const camY=Math.min(100,Math.max(0,CFG.cameraHeight))/100*CAM_Y_FULL*areaScale,camZ=CAM_Z0;
+    const wDev=canvas.width,hDev=canvas.height,focal=hDev/(2*Math.tan(FOV/2*Math.PI/180));
+    if(P.hover<=.001){hitX=0;hitZ=-1e6}else{
+      const hit=groundHit(P.sx,P.sy,wDev,hDev,focal,pitch,roll,camY,camZ);
+      if(hit){hitX=hit.x;hitZ=hit.z}else if(hitZ===-1e6){hitX=0;hitZ=FIELD_D}}
+    gl.uniform2f(u.res,wDev,hDev);gl.uniform1f(u.focal,focal);gl.uniform1f(u.time,phase);gl.uniform1f(u.amp,CFG.waveHeight);
+    gl.uniform1f(u.scatter,CFG.scatter);gl.uniform1f(u.freq,TAU/Math.max(50,CFG.waveLength));gl.uniform2f(u.dir,0,-1);
+    gl.uniform1f(u.flow,flow);gl.uniform1f(u.depth,FIELD_D);gl.uniform1f(u.camY,camY);gl.uniform1f(u.camZ,camZ);
+    gl.uniform1f(u.pitch,pitch);gl.uniform1f(u.roll,roll);gl.uniform1f(u.dot,CFG.dotSize);gl.uniform1f(u.colorCount,CFG.colors.length);
+    gl.uniform2f(u.jit,spacingX*.25,spacingZ*.7);gl.uniform3fv(u.colors,palBuf);gl.uniform3f(u.cursor,hitX,hitZ,P.hover);
+    gl.uniform1f(u.curR,Math.max(1,CFG.cursorRadius/100*(FIELD_W/2)));gl.uniform1f(u.curS,CFG.cursorLift);gl.uniform1f(u.hover,hoverGlow/100);
+    gl.bindBuffer(gl.ARRAY_BUFFER,gridBuf);gl.enableVertexAttribArray(aGrid);gl.vertexAttribPointer(aGrid,2,gl.FLOAT,false,0,0);
+    gl.bindBuffer(gl.ARRAY_BUFFER,seedBuf);gl.enableVertexAttribArray(aSeed);gl.vertexAttribPointer(aSeed,2,gl.FLOAT,false,0,0);
+    gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.POINTS,0,count);
+  }
+  new ResizeObserver(resize).observe(canvas);resize();
+  if(!reduceW){
+    new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(host);
+    let skip=false;
+    (function frame(now){requestAnimationFrame(frame);if(!vis)return;if(LOW){skip=!skip;if(skip)return}const dt=Math.min((now-last)/1000,.05);last=now;draw(dt);canvas.classList.add('on')})(last);
+  }else{canvas.classList.add('on')}
+}
+
+
+/* initialisation */
+apply();
+onScroll();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measureTops();measureBands();updateAbout()});
+addEventListener('load',()=>{measureTops();measureBands();updateAbout()});
+/* le fond 3D démarre une fois la page chargée, pour ne pas retarder l'affichage du texte */
+const wavePlease=()=>setTimeout(()=>idle(startWave),700);
+if(document.readyState==='complete')wavePlease();else addEventListener('load',wavePlease);
+
+/* TARIFS : fond animé (rubans), chiffres qui montent, parallaxe du « € » */
+(function(){
+  const sec=document.getElementById('tarifs');if(!sec||reduce)return;
+  const cv=sec.querySelector('.tbg'),eu=sec.querySelector('.teuro'),ctx=cv.getContext('2d');
+  sec.querySelectorAll('.trow').forEach((r,i)=>r.style.setProperty('--i',i));
+  let W=0,H=0,dpr=1,vis=false,raf=0,t0=0,born=0;
+  const P={x:.5,y:.4,tx:.5,ty:.4,on:0};
+  function size(){dpr=Math.min(devicePixelRatio||1,1.5);W=sec.clientWidth;H=sec.clientHeight;cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
+  size();new ResizeObserver(size).observe(sec);
+  sec.addEventListener('pointermove',e=>{const r=sec.getBoundingClientRect();P.tx=(e.clientX-r.left)/r.width;P.ty=(e.clientY-r.top)/r.height;P.on=1});
+  sec.addEventListener('pointerleave',()=>{P.on=0});
+  const N=11;
+  function frame(now){
+    raf=0;if(!vis)return;
+    if(!t0)t0=now;const t=(now-t0)/1000,age=(now-born)/1000;
+    const burst=1+3.2*Math.exp(-age*1.5);
+    P.x+=(P.tx-P.x)*.06;P.y+=(P.ty-P.y)*.06;
+    if(!P.on){P.tx=.5+Math.cos(t*.35)*.3;P.ty=.45+Math.sin(t*.28)*.25}
+    ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+    const px=P.x*W,py=P.y*H;
+    const g=ctx.createRadialGradient(px,py,0,px,py,Math.max(W,H)*.42);
+    g.addColorStop(0,'rgba(212,105,63,.42)');g.addColorStop(.5,'rgba(212,105,63,.12)');g.addColorStop(1,'rgba(212,105,63,0)');
+    ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+    ctx.lineWidth=1.6;const step=Math.max(10,Math.round(W/90));
+    for(let k=0;k<N;k++){
+      const f=k/(N-1),base=H*(.08+f*.86),amp=(14+f*34)*burst,ph=k*.7+t*(.35+f*.25);
+      ctx.beginPath();
+      for(let x=0;x<=W+step;x+=step){
+        const nx=x/W,d=Math.hypot(x-px,base-py),pull=Math.exp(-d*d/(2*(W*.14)**2));
+        const y=base+Math.sin(nx*5.2+ph)*amp+Math.sin(nx*11+ph*1.7)*amp*.25-pull*60;
+        x?ctx.lineTo(x,y):ctx.moveTo(x,y);
+      }
+      ctx.strokeStyle='rgba(168,74,37,'+(.2+.34*(1-Math.abs(f-.5)*2))+')';ctx.stroke();
+    }
+    raf=requestAnimationFrame(frame);
+  }
+  function setSp(){const r=sec.getBoundingClientRect(),vh=innerHeight;sec.style.setProperty('--sp',Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height))).toFixed(3))}
+  addEventListener('scroll',()=>{if(vis)requestAnimationFrame(setSp)},{passive:true});
+  /* chiffres : 0 → prix, une seule fois */
+  const money=[...sec.querySelectorAll('.px b')];
+  function count(el){
+    if(el._busy)return;
+    const txt=el.textContent,m=txt.match(/\d[\d\s\u00a0,.]*\d|\d/);if(!m)return;
+    const raw=m[0],sep=/\u00a0| /.test(raw)?' ':(/,/.test(raw)?',':(/\./.test(raw)?'.':'')),n=parseInt(raw.replace(/\D/g,''),10);
+    const pre=txt.slice(0,m.index),post=txt.slice(m.index+raw.length);
+    const fmt=v=>{let s=String(v);if(sep)s=s.replace(/\B(?=(\d{3})+(?!\d))/g,sep===','?',':sep==='.'?'.':'\u00a0');return pre+s+post};
+    const d=1500,s0=performance.now();let last=txt;el._busy=true;
+    (function st(now){
+      if(el.textContent!==last){el._busy=false;return} /* langue changée : on laisse faire */
+      const p=Math.min(1,(now-s0)/d),e=1-Math.pow(1-p,4),v=Math.round(n*e);
+      const out=p>=1?txt:fmt(v);el.textContent=out;last=out;
+      if(p<1)requestAnimationFrame(st);else el._busy=false;
+    })(s0);
+  }
+  /* à chaque survol d'une offre, le prix repart de 0 (1,5 s) */
+  sec.querySelectorAll('.trow').forEach(r=>{const b=r.querySelector('.px b');if(b)r.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'||e.pointerType==='pen')count(b)})});
+  let counted=false;
+  new IntersectionObserver(es=>{
+    const on=es[0].isIntersecting;
+    if(on&&!vis){vis=true;born=performance.now();sec.classList.add('live');setSp();if(!raf)raf=requestAnimationFrame(frame)}
+    if(!on)vis=false;
+    if(on&&!counted){counted=true;setTimeout(()=>money.forEach((b,i)=>setTimeout(()=>count(b),i*140)),350)}
+  },{threshold:.12}).observe(sec);
+})();
+</script>
+
+
+</body></html>
